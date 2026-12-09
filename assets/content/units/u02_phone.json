@@ -1,0 +1,91 @@
+{
+  "id": "u02",
+  "group": "daily",
+  "title": "Gọi điện thoại",
+  "title_en": "Phone Calls",
+  "level": "A2",
+  "description": "Gọi và nghe điện thoại, để lại lời nhắn, xin nhắc lại khi nghe không rõ.",
+  "icon": "phone",
+  "vocabulary": [
+    {"id": "u02v01", "word": "call back", "ipa": "/kɔːl ˈbæk/", "pos": "cụm động từ", "meaning": "gọi lại", "example": "Could you call me back after lunch?", "example_vi": "Anh/chị có thể gọi lại cho tôi sau bữa trưa không?"},
+    {"id": "u02v02", "word": "hold on", "ipa": "/həʊld ˈɒn/", "pos": "cụm động từ", "meaning": "chờ máy, đợi một chút", "example": "Hold on a moment, please.", "example_vi": "Xin vui lòng chờ máy một lát."},
+    {"id": "u02v03", "word": "put through", "ipa": "/pʊt ˈθruː/", "pos": "cụm động từ", "meaning": "nối máy", "example": "I'll put you through to the manager.", "example_vi": "Tôi sẽ nối máy cho anh/chị gặp trưởng phòng."},
+    {"id": "u02v04", "word": "extension", "ipa": "/ɪkˈstenʃn/", "pos": "danh từ", "meaning": "số máy lẻ", "example": "Please call extension 205.", "example_vi": "Vui lòng gọi số máy lẻ 205."},
+    {"id": "u02v05", "word": "message", "ipa": "/ˈmesɪdʒ/", "pos": "danh từ", "meaning": "lời nhắn, tin nhắn", "example": "Can I leave a message for Mr. Tuan?", "example_vi": "Tôi có thể để lại lời nhắn cho anh Tuấn không?"},
+    {"id": "u02v06", "word": "voicemail", "ipa": "/ˈvɔɪsmeɪl/", "pos": "danh từ", "meaning": "hộp thư thoại", "example": "I left a voicemail this morning.", "example_vi": "Sáng nay tôi đã để lại tin nhắn thoại."},
+    {"id": "u02v07", "word": "available", "ipa": "/əˈveɪləbl/", "pos": "tính từ", "meaning": "rảnh, có thể nghe máy", "example": "Is Ms. Lee available now?", "example_vi": "Bà Lee có rảnh nghe máy bây giờ không?"},
+    {"id": "u02v08", "word": "busy", "ipa": "/ˈbɪzi/", "pos": "tính từ", "meaning": "bận", "example": "I'm afraid he's busy at the moment.", "example_vi": "Tôi e là anh ấy đang bận."},
+    {"id": "u02v09", "word": "speak up", "ipa": "/spiːk ˈʌp/", "pos": "cụm động từ", "meaning": "nói to hơn", "example": "Could you speak up a little, please?", "example_vi": "Anh/chị có thể nói to hơn một chút được không?"},
+    {"id": "u02v10", "word": "repeat", "ipa": "/rɪˈpiːt/", "pos": "động từ", "meaning": "nhắc lại", "example": "Sorry, could you repeat that?", "example_vi": "Xin lỗi, anh/chị nhắc lại được không?"},
+    {"id": "u02v11", "word": "spell", "ipa": "/spel/", "pos": "động từ", "meaning": "đánh vần", "example": "Could you spell your surname, please?", "example_vi": "Anh/chị đánh vần họ của mình được không?"},
+    {"id": "u02v12", "word": "connection", "ipa": "/kəˈnekʃn/", "pos": "danh từ", "meaning": "kết nối, đường truyền", "example": "The connection is very bad today.", "example_vi": "Đường truyền hôm nay rất kém."},
+    {"id": "u02v13", "word": "signal", "ipa": "/ˈsɪɡnəl/", "pos": "danh từ", "meaning": "sóng (điện thoại)", "example": "I'm in the lift, so the signal is weak.", "example_vi": "Tôi đang ở trong thang máy nên sóng yếu."},
+    {"id": "u02v14", "word": "hang up", "ipa": "/hæŋ ˈʌp/", "pos": "cụm động từ", "meaning": "cúp máy", "example": "Please don't hang up. I'll check for you.", "example_vi": "Xin đừng cúp máy. Tôi sẽ kiểm tra giúp anh/chị."},
+    {"id": "u02v15", "word": "missed call", "ipa": "/ˌmɪst ˈkɔːl/", "pos": "danh từ", "meaning": "cuộc gọi nhỡ", "example": "I have three missed calls from my daughter.", "example_vi": "Tôi có ba cuộc gọi nhỡ từ con gái."},
+    {"id": "u02v16", "word": "mobile number", "ipa": "/ˈməʊbaɪl ˈnʌmbə(r)/", "pos": "danh từ", "meaning": "số điện thoại di động", "example": "Can I have your mobile number?", "example_vi": "Cho tôi xin số di động của anh/chị nhé?"},
+    {"id": "u02v17", "word": "reception", "ipa": "/rɪˈsepʃn/", "pos": "danh từ", "meaning": "quầy lễ tân", "example": "Please call reception if you need anything.", "example_vi": "Vui lòng gọi lễ tân nếu cần gì."},
+    {"id": "u02v18", "word": "appointment", "ipa": "/əˈpɔɪntmənt/", "pos": "danh từ", "meaning": "cuộc hẹn", "example": "I'd like to make an appointment for Thursday.", "example_vi": "Tôi muốn đặt một cuộc hẹn vào thứ Năm."},
+    {"id": "u02v19", "word": "confirm", "ipa": "/kənˈfɜːm/", "pos": "động từ", "meaning": "xác nhận", "example": "I'm calling to confirm our meeting tomorrow.", "example_vi": "Tôi gọi để xác nhận cuộc họp ngày mai."},
+    {"id": "u02v20", "word": "reschedule", "ipa": "/ˌriːˈʃedjuːl/", "pos": "động từ", "meaning": "dời lịch, sắp xếp lại lịch", "example": "Can we reschedule the call to Friday?", "example_vi": "Chúng ta dời cuộc gọi sang thứ Sáu được không?"},
+    {"id": "u02v21", "word": "urgent", "ipa": "/ˈɜːdʒənt/", "pos": "tính từ", "meaning": "khẩn cấp, gấp", "example": "It's quite urgent, so please call me today.", "example_vi": "Việc khá gấp, nên vui lòng gọi tôi trong hôm nay."},
+    {"id": "u02v22", "word": "regarding", "ipa": "/rɪˈɡɑːdɪŋ/", "pos": "giới từ", "meaning": "về việc, liên quan đến", "example": "I'm calling regarding your order.", "example_vi": "Tôi gọi về đơn hàng của anh/chị."},
+    {"id": "u02v23", "word": "cut off", "ipa": "/kʌt ˈɒf/", "pos": "cụm động từ", "meaning": "(cuộc gọi) bị ngắt", "example": "Sorry, we got cut off.", "example_vi": "Xin lỗi, cuộc gọi vừa bị ngắt."},
+    {"id": "u02v24", "word": "caller", "ipa": "/ˈkɔːlə(r)/", "pos": "danh từ", "meaning": "người gọi đến", "example": "The caller didn't leave a name.", "example_vi": "Người gọi không để lại tên."},
+    {"id": "u02v25", "word": "dial", "ipa": "/ˈdaɪəl/", "pos": "động từ", "meaning": "bấm số, quay số", "example": "Dial 0 for an outside line.", "example_vi": "Bấm số 0 để gọi ra ngoài."},
+    {"id": "u02v26", "word": "on behalf of", "ipa": "/ɒn bɪˈhɑːf əv/", "pos": "cụm giới từ", "meaning": "thay mặt cho", "example": "I'm calling on behalf of Mr. Dung.", "example_vi": "Tôi gọi thay mặt cho anh Dũng."},
+    {"id": "u02v27", "word": "slowly", "ipa": "/ˈsləʊli/", "pos": "trạng từ", "meaning": "chậm, chậm rãi", "example": "Could you speak more slowly, please?", "example_vi": "Anh/chị có thể nói chậm hơn được không?"},
+    {"id": "u02v28", "word": "landline", "ipa": "/ˈlændlaɪn/", "pos": "danh từ", "meaning": "điện thoại bàn", "example": "You can reach me on my landline at the office.", "example_vi": "Anh/chị có thể gọi số máy bàn ở văn phòng của tôi."}
+  ],
+  "lessons": [
+    {
+      "id": "u02l1",
+      "title": "Gọi đến văn phòng",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u02v01", "u02v02", "u02v03", "u02v04", "u02v05", "u02v06", "u02v07", "u02v08", "u02v14", "u02v17", "u02v22", "u02v24", "u02v26", "u02v28"]},
+        {"type": "dialogue", "title": "Gọi gặp trưởng phòng", "lines": [
+          {"speaker": "Receptionist", "en": "Good afternoon, Delta Trading. How can I help you?", "vi": "Chào buổi chiều, Công ty Delta Trading xin nghe. Tôi có thể giúp gì ạ?"},
+          {"speaker": "Mr. Binh", "en": "Hello. Could I speak to Ms. Parker, please?", "vi": "Xin chào. Cho tôi nói chuyện với bà Parker được không?"},
+          {"speaker": "Receptionist", "en": "May I ask who's calling?", "vi": "Xin hỏi ai đang gọi ạ?"},
+          {"speaker": "Mr. Binh", "en": "This is Binh from Sao Viet Company. I'm calling regarding our contract.", "vi": "Tôi là Bình ở Công ty Sao Việt. Tôi gọi về hợp đồng của chúng tôi."},
+          {"speaker": "Receptionist", "en": "Hold on, please. I'm sorry, she's busy at the moment. Would you like to leave a message?", "vi": "Xin chờ máy. Rất tiếc, bà ấy đang bận. Anh có muốn để lại lời nhắn không?"},
+          {"speaker": "Mr. Binh", "en": "Yes. Could you ask her to call me back this afternoon?", "vi": "Có. Chị nhắn bà ấy gọi lại cho tôi chiều nay được không?"}
+        ]},
+        {"type": "grammar", "title": "Đề nghị lịch sự với Could I / Could you", "explain": "'Could I...?' dùng để xin phép, 'Could you...?' dùng để nhờ người khác. Cả hai lịch sự hơn 'Can'. Thêm 'please' ở cuối câu để thêm phần nhã nhặn.", "examples": [
+          {"en": "Could I speak to Mr. Nam, please?", "vi": "Cho tôi nói chuyện với anh Nam được không ạ?"},
+          {"en": "Could you call me back later?", "vi": "Anh/chị gọi lại cho tôi sau được không?"}
+        ]},
+        {"type": "choice", "question": "Bạn muốn nhờ lễ tân nối máy cho người khác. Câu nào lịch sự nhất?", "options": ["Could you put me through to Mr. Long, please?", "Give me Mr. Long.", "I want Mr. Long now."], "answer": 0, "explain": "'Could you... please?' là cách nhờ vả lịch sự, phù hợp trong công việc."},
+        {"type": "fill", "sentence": "I'm calling ___ your invoice.", "options": ["regarding", "regard", "regards"], "answer": 0, "explain": "'Regarding' (về việc) đứng trước danh từ nói lý do cuộc gọi."},
+        {"type": "order", "vi": "Tôi có thể để lại lời nhắn không?", "answer": "Can I leave a message", "explain": "Cụm cố định: leave a message (để lại lời nhắn)."},
+        {"type": "listen", "text": "Hold on, please. I'll put you through.", "options": ["Xin chờ máy, tôi sẽ nối máy cho anh/chị.", "Xin cúp máy và gọi lại sau.", "Số máy này không đúng."], "answer": 0, "explain": "'Hold on' = chờ máy, 'put through' = nối máy."},
+        {"type": "speak", "text": "Could I speak to Ms. Parker, please?", "vi": "Cho tôi nói chuyện với bà Parker được không ạ?"}
+      ]
+    },
+    {
+      "id": "u02l2",
+      "title": "Khi nghe không rõ",
+      "minutes": 7,
+      "steps": [
+        {"type": "vocab", "words": ["u02v09", "u02v10", "u02v11", "u02v12", "u02v13", "u02v15", "u02v16", "u02v18", "u02v19", "u02v20", "u02v21", "u02v23", "u02v25", "u02v27"]},
+        {"type": "dialogue", "title": "Đường truyền kém", "lines": [
+          {"speaker": "Ms. Wong", "en": "Hi, Thanh. I'm calling to confirm our appointment on Thursday.", "vi": "Chào anh Thành. Tôi gọi để xác nhận cuộc hẹn hôm thứ Năm."},
+          {"speaker": "Mr. Thanh", "en": "Sorry, the connection is bad. Could you speak up a little?", "vi": "Xin lỗi, đường truyền kém quá. Chị nói to hơn một chút được không?"},
+          {"speaker": "Ms. Wong", "en": "Of course. Our appointment on Thursday at ten.", "vi": "Được. Cuộc hẹn hôm thứ Năm lúc mười giờ."},
+          {"speaker": "Mr. Thanh", "en": "I'm afraid I need to reschedule. Is Friday possible?", "vi": "Tôi e là phải dời lịch. Thứ Sáu có được không?"},
+          {"speaker": "Ms. Wong", "en": "Friday is fine. Could you send me your mobile number?", "vi": "Thứ Sáu được. Anh gửi tôi số di động nhé?"},
+          {"speaker": "Mr. Thanh", "en": "Sure. I'll text it to you right after this call.", "vi": "Chắc chắn rồi. Tôi sẽ nhắn ngay sau cuộc gọi này."}
+        ]},
+        {"type": "grammar", "title": "Dùng 'I'll' để hứa hoặc quyết định ngay", "explain": "'I'll' (= I will) dùng khi bạn quyết định hoặc hứa làm gì ngay lúc nói. Rất hay dùng khi kết thúc cuộc gọi.", "examples": [
+          {"en": "I'll call you back in ten minutes.", "vi": "Tôi sẽ gọi lại cho anh/chị sau mười phút."},
+          {"en": "I'll send you the details by email.", "vi": "Tôi sẽ gửi chi tiết qua email."}
+        ]},
+        {"type": "choice", "question": "Bạn không nghe rõ đối phương nói gì. Bạn nên nói:", "options": ["Sorry, could you repeat that, please?", "What? Again!", "You speak bad."], "answer": 0, "explain": "Hỏi lại lịch sự bằng 'Sorry, could you repeat that, please?' là hoàn toàn bình thường, kể cả với người bản xứ."},
+        {"type": "fill", "sentence": "Don't worry. I ___ call you back this afternoon.", "options": ["'ll", "am", "did"], "answer": 0, "explain": "Hứa làm gì đó: dùng 'I'll' + động từ nguyên mẫu."},
+        {"type": "order", "vi": "Anh/chị có thể nói chậm hơn được không?", "answer": "Could you speak more slowly please", "explain": "'More slowly' = chậm hơn. 'Please' có thể đặt ở cuối câu."},
+        {"type": "listen", "text": "Sorry, we got cut off.", "options": ["Xin lỗi, cuộc gọi vừa bị ngắt.", "Xin lỗi, tôi đang bận.", "Xin lỗi, tôi gọi nhầm số."], "answer": 0, "explain": "'Get cut off' = cuộc gọi bị ngắt giữa chừng."},
+        {"type": "speak", "text": "Sorry, the connection is bad. Could you speak up a little?", "vi": "Xin lỗi, đường truyền kém. Anh/chị nói to hơn một chút được không?"}
+      ]
+    }
+  ]
+}

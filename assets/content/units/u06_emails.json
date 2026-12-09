@@ -1,0 +1,92 @@
+{
+  "id": "u06",
+  "group": "work",
+  "title": "Viết email",
+  "title_en": "Writing Emails",
+  "level": "A2",
+  "description": "Mở đầu, trình bày yêu cầu, gửi tệp đính kèm và kết thúc email công việc.",
+  "icon": "email",
+  "vocabulary": [
+    {"id": "u06v01", "word": "subject line", "ipa": "/ˈsʌbdʒɪkt laɪn/", "pos": "danh từ", "meaning": "dòng tiêu đề email", "example": "Write a clear subject line.", "example_vi": "Hãy viết dòng tiêu đề rõ ràng."},
+    {"id": "u06v02", "word": "attachment", "ipa": "/əˈtætʃmənt/", "pos": "danh từ", "meaning": "tệp đính kèm", "example": "I can't open the attachment.", "example_vi": "Tôi không mở được tệp đính kèm."},
+    {"id": "u06v03", "word": "attach", "ipa": "/əˈtætʃ/", "pos": "động từ", "meaning": "đính kèm", "example": "I have attached the contract.", "example_vi": "Tôi đã đính kèm hợp đồng."},
+    {"id": "u06v04", "word": "forward", "ipa": "/ˈfɔːwəd/", "pos": "động từ", "meaning": "chuyển tiếp", "example": "Could you forward this email to the team?", "example_vi": "Anh/chị chuyển tiếp email này cho cả nhóm được không?"},
+    {"id": "u06v05", "word": "reply", "ipa": "/rɪˈplaɪ/", "pos": "động từ, danh từ", "meaning": "trả lời, hồi đáp", "example": "Thank you for your quick reply.", "example_vi": "Cảm ơn anh/chị đã phản hồi nhanh."},
+    {"id": "u06v06", "word": "recipient", "ipa": "/rɪˈsɪpiənt/", "pos": "danh từ", "meaning": "người nhận", "example": "Check the recipients before you send.", "example_vi": "Kiểm tra người nhận trước khi gửi."},
+    {"id": "u06v07", "word": "copy in", "ipa": "/ˈkɒpi ɪn/", "pos": "cụm động từ", "meaning": "cc (gửi đồng thời) cho ai", "example": "I've copied in my manager.", "example_vi": "Tôi đã cc cho quản lý của tôi."},
+    {"id": "u06v08", "word": "regards", "ipa": "/rɪˈɡɑːdz/", "pos": "danh từ", "meaning": "lời chào (cuối thư)", "example": "Best regards, Hoang", "example_vi": "Trân trọng, Hoàng"},
+    {"id": "u06v09", "word": "sincerely", "ipa": "/sɪnˈsɪəli/", "pos": "trạng từ", "meaning": "trân trọng (cuối thư trang trọng)", "example": "Yours sincerely, Nguyen Van An", "example_vi": "Trân trọng, Nguyễn Văn An"},
+    {"id": "u06v10", "word": "enquiry", "ipa": "/ɪnˈkwaɪəri/", "pos": "danh từ", "meaning": "yêu cầu thông tin, thắc mắc", "example": "Thank you for your enquiry about our services.", "example_vi": "Cảm ơn anh/chị đã quan tâm hỏi về dịch vụ của chúng tôi."},
+    {"id": "u06v11", "word": "request", "ipa": "/rɪˈkwest/", "pos": "danh từ, động từ", "meaning": "yêu cầu, đề nghị", "example": "I'm writing to request a price list.", "example_vi": "Tôi viết thư này để xin bảng giá."},
+    {"id": "u06v12", "word": "apologise", "ipa": "/əˈpɒlədʒaɪz/", "pos": "động từ", "meaning": "xin lỗi", "example": "We apologise for the delay.", "example_vi": "Chúng tôi xin lỗi vì sự chậm trễ."},
+    {"id": "u06v13", "word": "inconvenience", "ipa": "/ˌɪnkənˈviːniəns/", "pos": "danh từ", "meaning": "sự bất tiện", "example": "Sorry for any inconvenience.", "example_vi": "Xin lỗi vì mọi bất tiện."},
+    {"id": "u06v14", "word": "appreciate", "ipa": "/əˈpriːʃieɪt/", "pos": "động từ", "meaning": "đánh giá cao, cảm kích", "example": "I really appreciate your help.", "example_vi": "Tôi rất cảm kích sự giúp đỡ của anh/chị."},
+    {"id": "u06v15", "word": "reminder", "ipa": "/rɪˈmaɪndə(r)/", "pos": "danh từ", "meaning": "lời nhắc", "example": "This is a friendly reminder about tomorrow's meeting.", "example_vi": "Xin nhắc nhẹ về cuộc họp ngày mai."},
+    {"id": "u06v16", "word": "draft", "ipa": "/drɑːft/", "pos": "danh từ", "meaning": "bản nháp", "example": "Please see the first draft of the report.", "example_vi": "Mời xem bản nháp đầu tiên của báo cáo."},
+    {"id": "u06v17", "word": "invoice", "ipa": "/ˈɪnvɔɪs/", "pos": "danh từ", "meaning": "hóa đơn (thương mại)", "example": "Please find the invoice attached.", "example_vi": "Hóa đơn được đính kèm trong email."},
+    {"id": "u06v18", "word": "quotation", "ipa": "/kwəʊˈteɪʃn/", "pos": "danh từ", "meaning": "bảng báo giá", "example": "Could you send us a quotation for 500 units?", "example_vi": "Anh/chị gửi chúng tôi báo giá cho 500 sản phẩm được không?"},
+    {"id": "u06v19", "word": "schedule", "ipa": "/ˈʃedjuːl/", "pos": "danh từ", "meaning": "lịch trình", "example": "I'll check my schedule and get back to you.", "example_vi": "Tôi sẽ xem lịch và phản hồi anh/chị."},
+    {"id": "u06v20", "word": "promptly", "ipa": "/ˈprɒmptli/", "pos": "trạng từ", "meaning": "nhanh chóng, kịp thời", "example": "Thank you for replying so promptly.", "example_vi": "Cảm ơn anh/chị đã trả lời nhanh như vậy."},
+    {"id": "u06v21", "word": "kindly", "ipa": "/ˈkaɪndli/", "pos": "trạng từ", "meaning": "vui lòng (trang trọng)", "example": "Kindly confirm receipt of this email.", "example_vi": "Vui lòng xác nhận đã nhận được email này."},
+    {"id": "u06v22", "word": "further", "ipa": "/ˈfɜːðə(r)/", "pos": "tính từ", "meaning": "thêm, bổ sung", "example": "Please contact me if you need further information.", "example_vi": "Vui lòng liên hệ tôi nếu cần thêm thông tin."},
+    {"id": "u06v23", "word": "assistance", "ipa": "/əˈsɪstəns/", "pos": "danh từ", "meaning": "sự hỗ trợ", "example": "Thank you for your assistance.", "example_vi": "Cảm ơn sự hỗ trợ của anh/chị."},
+    {"id": "u06v24", "word": "acknowledge", "ipa": "/əkˈnɒlɪdʒ/", "pos": "động từ", "meaning": "xác nhận (đã nhận)", "example": "Please acknowledge receipt of the documents.", "example_vi": "Vui lòng xác nhận đã nhận được tài liệu."},
+    {"id": "u06v25", "word": "in advance", "ipa": "/ɪn ədˈvɑːns/", "pos": "cụm từ", "meaning": "trước", "example": "Thank you in advance for your help.", "example_vi": "Xin cảm ơn trước sự giúp đỡ của anh/chị."},
+    {"id": "u06v26", "word": "signature", "ipa": "/ˈsɪɡnətʃə(r)/", "pos": "danh từ", "meaning": "chữ ký", "example": "Please add your phone number to your email signature.", "example_vi": "Hãy thêm số điện thoại vào chữ ký email."},
+    {"id": "u06v27", "word": "out of office", "ipa": "/ˌaʊt əv ˈɒfɪs/", "pos": "cụm từ", "meaning": "vắng mặt (không ở văn phòng)", "example": "I'm out of office until Monday.", "example_vi": "Tôi vắng mặt đến thứ Hai."},
+    {"id": "u06v28", "word": "approve", "ipa": "/əˈpruːv/", "pos": "động từ", "meaning": "phê duyệt", "example": "The director has approved the budget.", "example_vi": "Giám đốc đã phê duyệt ngân sách."}
+  ],
+  "lessons": [
+    {
+      "id": "u06l1",
+      "title": "Mở đầu và nêu mục đích",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u06v01", "u06v05", "u06v06", "u06v07", "u06v08", "u06v09", "u06v10", "u06v11", "u06v14", "u06v18", "u06v19", "u06v22", "u06v25", "u06v26"]},
+        {"type": "dialogue", "title": "Email xin báo giá", "lines": [
+          {"speaker": "Email", "en": "Subject: Request for quotation – office chairs", "vi": "Tiêu đề: Đề nghị báo giá – ghế văn phòng"},
+          {"speaker": "Email", "en": "Dear Mr. Brown,", "vi": "Kính gửi ông Brown,"},
+          {"speaker": "Email", "en": "I am writing to request a quotation for 50 office chairs.", "vi": "Tôi viết thư này để đề nghị báo giá cho 50 chiếc ghế văn phòng."},
+          {"speaker": "Email", "en": "We would also appreciate some information about delivery times.", "vi": "Chúng tôi cũng rất mong nhận được thông tin về thời gian giao hàng."},
+          {"speaker": "Email", "en": "Thank you in advance for your help.", "vi": "Xin cảm ơn trước sự giúp đỡ của ông."},
+          {"speaker": "Email", "en": "Best regards, Tran Thi Lan", "vi": "Trân trọng, Trần Thị Lan"}
+        ]},
+        {"type": "grammar", "title": "Cấu trúc email công việc", "explain": "Một email ngắn gồm: lời chào (Dear + tên), câu nêu mục đích (I am writing to + động từ), nội dung chính, lời kết (Thank you / I look forward to hearing from you) và ký tên (Best regards). Trong email trang trọng, nên viết đầy đủ 'I am' thay vì 'I'm'.", "examples": [
+          {"en": "I am writing to confirm our meeting on Monday.", "vi": "Tôi viết thư này để xác nhận cuộc họp vào thứ Hai."},
+          {"en": "I am writing regarding your order.", "vi": "Tôi viết thư về đơn hàng của anh/chị."},
+          {"en": "I look forward to hearing from you.", "vi": "Mong sớm nhận được phản hồi của anh/chị."}
+        ]},
+        {"type": "fill", "sentence": "I am writing ___ request a price list.", "options": ["to", "for", "with"], "answer": 0, "explain": "Cấu trúc nêu mục đích: I am writing to + động từ nguyên mẫu."},
+        {"type": "choice", "question": "Lời kết nào phù hợp cho email công việc thông thường?", "options": ["Best regards,", "Love,", "Bye bye,"], "answer": 0, "explain": "'Best regards' lịch sự và phổ biến nhất trong email công việc."},
+        {"type": "order", "vi": "Mong sớm nhận được phản hồi của anh/chị.", "answer": "I look forward to hearing from you", "explain": "Sau 'look forward to', động từ dùng dạng -ing: hearing."},
+        {"type": "listen", "text": "Thank you in advance for your help.", "options": ["Xin cảm ơn trước sự giúp đỡ của anh/chị.", "Cảm ơn vì đã giúp tôi hôm qua.", "Tôi sẽ giúp anh/chị sau."], "answer": 0, "explain": "'In advance' = trước (cảm ơn trước khi được giúp)."},
+        {"type": "speak", "text": "I am writing to request a quotation.", "vi": "Tôi viết thư này để đề nghị báo giá."}
+      ]
+    },
+    {
+      "id": "u06l2",
+      "title": "Đính kèm, xin lỗi và nhắc việc",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u06v02", "u06v03", "u06v04", "u06v12", "u06v13", "u06v15", "u06v16", "u06v17", "u06v20", "u06v21", "u06v23", "u06v24", "u06v27", "u06v28"]},
+        {"type": "dialogue", "title": "Email gửi hóa đơn và xin lỗi", "lines": [
+          {"speaker": "Email", "en": "Dear Ms. Taylor,", "vi": "Kính gửi bà Taylor,"},
+          {"speaker": "Email", "en": "Please find attached the invoice for your recent order.", "vi": "Xin gửi kèm hóa đơn cho đơn hàng gần đây của bà."},
+          {"speaker": "Email", "en": "We apologise for the delay and for any inconvenience this may have caused.", "vi": "Chúng tôi xin lỗi vì sự chậm trễ và mọi bất tiện có thể đã gây ra."},
+          {"speaker": "Email", "en": "I would be grateful if you could confirm receipt.", "vi": "Tôi rất cảm ơn nếu bà có thể xác nhận đã nhận được."},
+          {"speaker": "Email", "en": "Please let me know if you need any further assistance.", "vi": "Vui lòng cho tôi biết nếu bà cần hỗ trợ thêm."},
+          {"speaker": "Email", "en": "Kind regards, Pham Minh Tuan", "vi": "Trân trọng, Phạm Minh Tuấn"}
+        ]},
+        {"type": "grammar", "title": "Nhờ vả trang trọng trong email", "explain": "'Please find attached...' = xin gửi kèm... 'I would be grateful if you could + động từ' = tôi rất cảm ơn nếu anh/chị có thể... Cấu trúc này lịch sự hơn 'Please + động từ', phù hợp khi viết cho khách hàng hoặc cấp trên.", "examples": [
+          {"en": "Please find attached the meeting agenda.", "vi": "Xin gửi kèm chương trình họp."},
+          {"en": "I would be grateful if you could reply by Friday.", "vi": "Tôi rất cảm ơn nếu anh/chị có thể trả lời trước thứ Sáu."}
+        ]},
+        {"type": "fill", "sentence": "I would be grateful if you ___ send me the report.", "options": ["could", "can to", "will to"], "answer": 0, "explain": "Cấu trúc cố định: I would be grateful if you could + động từ nguyên mẫu."},
+        {"type": "choice", "question": "Bạn đi công tác và cài thư trả lời tự động. Câu nào phù hợp?", "options": ["I am out of office until 15 March.", "I am not in the office forever.", "Office is out of me."], "answer": 0, "explain": "'Out of office until + ngày' là câu chuẩn cho thư trả lời tự động."},
+        {"type": "order", "vi": "Chúng tôi xin lỗi vì sự chậm trễ.", "answer": "We apologise for the delay", "explain": "'Apologise for + danh từ' = xin lỗi vì điều gì."},
+        {"type": "listen", "text": "Please find attached the invoice.", "options": ["Xin gửi kèm hóa đơn.", "Vui lòng thanh toán hóa đơn.", "Hóa đơn đã bị mất."], "answer": 0, "explain": "'Please find attached' là câu mở đầu quen thuộc khi gửi tệp."},
+        {"type": "speak", "text": "Please let me know if you need any further assistance.", "vi": "Vui lòng cho tôi biết nếu anh/chị cần hỗ trợ thêm."}
+      ]
+    }
+  ]
+}

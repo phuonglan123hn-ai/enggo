@@ -1,0 +1,18 @@
+{
+  "intro": "Bài kiểm tra ngắn gồm 12 câu, không tính giờ. Nếu chưa chắc, bạn có thể chọn \"Tôi chưa biết\" — kết quả chỉ giúp gợi ý điểm bắt đầu phù hợp.",
+  "questions": [
+    {"level": "A1", "question": "Chọn từ đúng: \"My name ___ Hoa.\"", "options": ["is", "am", "are"], "answer": 0},
+    {"level": "A1", "question": "\"Nice to meet you\" nghĩa là gì?", "options": ["Rất vui được gặp anh/chị", "Hẹn gặp lại", "Cảm ơn anh/chị"], "answer": 0},
+    {"level": "A1", "question": "Chọn từ đúng: \"She ___ in a bank.\"", "options": ["works", "work", "working"], "answer": 0},
+    {"level": "A1", "question": "\"Turn left\" nghĩa là gì?", "options": ["Rẽ trái", "Rẽ phải", "Đi thẳng"], "answer": 0},
+    {"level": "A2", "question": "Chọn từ đúng: \"I ___ to Da Nang last month.\"", "options": ["went", "go", "have go"], "answer": 0},
+    {"level": "A2", "question": "Câu nào lịch sự nhất khi gọi món?", "options": ["I'd like the fish, please.", "Give me fish.", "I want fish."], "answer": 0},
+    {"level": "A2", "question": "Chọn từ đúng: \"I've had this cough ___ three days.\"", "options": ["for", "since", "ago"], "answer": 0},
+    {"level": "A2", "question": "\"Could you speak up?\" nghĩa là gì?", "options": ["Nói to hơn được không?", "Nói chậm lại được không?", "Phát biểu được không?"], "answer": 0},
+    {"level": "B1", "question": "Chọn từ đúng: \"We look forward to ___ you.\"", "options": ["meeting", "meet", "met"], "answer": 0},
+    {"level": "B1", "question": "Chọn từ đúng: \"Sales rose ___ 10% to 15%.\"", "options": ["from", "by", "at"], "answer": 0},
+    {"level": "B1", "question": "Chọn câu đúng ngữ pháp:", "options": ["If it rains tomorrow, we will cancel the trip.", "If it will rain tomorrow, we cancel the trip.", "If it rain tomorrow, we will cancel the trip."], "answer": 0},
+    {"level": "B1", "question": "\"I would be grateful if you could...\" thường dùng ở đâu?", "options": ["Email trang trọng", "Tin nhắn cho bạn thân", "Khi gọi món"], "answer": 0}
+  ],
+  "scoring": "Đúng từ 3/4 câu A1 → mở mức A2. Đúng thêm từ 3/4 câu A2 → mở mức B1. Tất cả bài học vẫn luôn mở, kết quả chỉ để gợi ý."
+}

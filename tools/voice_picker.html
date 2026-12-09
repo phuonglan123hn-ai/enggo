@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EngGo · Chọn giọng AI giống mẫu</title>
+<style>
+  :root { color-scheme: light; --navy:#1E3A8A; --teal:#0F766E; --ink:#0F172A; --ink2:#334155; --line:#CBD5E1; --bg:#F5F7FB; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.5 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 26px; margin: 0 0 6px; color: var(--navy); }
+  h2 { font-size: 20px; margin: 28px 0 10px; }
+  p { margin: 6px 0; color: var(--ink2); }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 10px 0; }
+  .warn { border-color: #D97706; background: #FFF7ED; }
+  button, select, input[type=file] { font: inherit; }
+  button { min-height: 48px; padding: 0 16px; border-radius: 10px; border: 1.5px solid var(--navy); background: #fff; color: var(--navy); cursor: pointer; font-weight: 600; }
+  button.pri { background: var(--navy); color: #fff; }
+  button[aria-pressed=true] { background: var(--teal); border-color: var(--teal); color: #fff; }
+  textarea { width: 100%; font: inherit; padding: 10px; border-radius: 10px; border: 1px solid var(--line); min-height: 70px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .voice { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+  .voice:first-child { border-top: 0; }
+  .voice b { display: block; }
+  .voice small { color: var(--ink2); }
+  code { background: #E2E8F0; padding: 2px 6px; border-radius: 6px; font-size: 15px; }
+  #result { font-size: 18px; }
+  audio { width: 100%; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Chọn giọng AI giống mẫu của bạn</h1>
+  <p>Nghe mẫu giọng của bạn, rồi nghe cùng một câu bằng từng giọng nữ Anh–Mỹ tự nhiên (Microsoft Neural). Chọn giọng giống nhất. Trang này chạy hoàn toàn trên máy bạn, không gửi file mẫu đi đâu.</p>
+
+  <div class="card warn" id="edgeNote" hidden>
+    <b>Nên mở trang này bằng trình duyệt Microsoft Edge.</b>
+    <p>Edge có sẵn các giọng "Online (Natural)" giống hệt giọng Azure Neural mà script sẽ dùng để tạo file. Trình duyệt hiện tại chỉ có <span id="nVoices">0</span> giọng nữ tiếng Anh tự nhiên.</p>
+  </div>
+
+  <h2>1. Mẫu giọng của bạn</h2>
+  <div class="card">
+    <input type="file" id="sample" accept="audio/*">
+    <audio id="player" controls hidden></audio>
+  </div>
+
+  <h2>2. Câu dùng để so sánh</h2>
+  <div class="card">
+    <textarea id="text">Good morning. Let me introduce my colleague, Mr. Lam. Could you say that again, please?</textarea>
+    <p>Mẹo: gõ đúng câu có trong mẫu của bạn để so sánh dễ hơn.</p>
+    <div class="row">
+      <span>Tốc độ:</span>
+      <button data-rate="0.88" aria-pressed="true">Chậm rõ (như trong app)</button>
+      <button data-rate="1" aria-pressed="false">Bình thường</button>
+      <button id="stop">Dừng</button>
+    </div>
+  </div>
+
+  <h2>3. Các giọng nữ Anh–Mỹ</h2>
+  <div class="card" id="list"><p>Đang tải danh sách giọng…</p></div>
+
+  <h2>4. Kết quả</h2>
+  <div class="card">
+    <p id="result">Chưa chọn giọng nào.</p>
+    <p>Sau khi chọn, chạy lệnh trong <code>RECORDING_GUIDE.md</code> mục 5 với tên giọng ở trên.</p>
+  </div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+let rate = 0.88, chosen = null;
+
+$('#sample').addEventListener('change', e => {
+  const f = e.target.files[0]; if (!f) return;
+  const p = $('#player'); p.src = URL.createObjectURL(f); p.hidden = false;
+});
+document.querySelectorAll('[data-rate]').forEach(b => b.addEventListener('click', () => {
+  rate = +b.dataset.rate;
+  document.querySelectorAll('[data-rate]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+}));
+$('#stop').addEventListener('click', () => speechSynthesis.cancel());
+
+/* "Microsoft Jenny Online (Natural) - English (United States)" -> "en-US-JennyNeural" */
+function azureName(v) {
+  const m = v.name.match(/Microsoft (\w+) Online \(Natural\)/);
+  return m ? `${v.lang}-${m[1]}Neural` : null;
+}
+const FEMALE = /female|aria|jenny|ana\b|michelle|emma|ava|nancy|sara|jane|amber|ashley|cora|elizabeth|monica|aria|samantha|allison|susan|zira/i;
+
+function render() {
+  const all = speechSynthesis.getVoices();
+  const vs = all.filter(v => /^en-US/i.test(v.lang) && FEMALE.test(v.name))
+                .sort((a, b) => (!!azureName(b)) - (!!azureName(a)) || a.name.localeCompare(b.name));
+  const natural = vs.filter(azureName).length;
+  $('#nVoices').textContent = natural;
+  $('#edgeNote').hidden = natural >= 3;
+  if (!vs.length) { $('#list').innerHTML = '<p>Trình duyệt này không có giọng nữ tiếng Anh. Hãy mở bằng Microsoft Edge.</p>'; return; }
+  $('#list').innerHTML = '';
+  vs.forEach(v => {
+    const az = azureName(v);
+    const row = document.createElement('div'); row.className = 'voice';
+    row.innerHTML = `<div><b>${v.name.replace(/ - English.*$/, '')}</b><small>${az ? 'Tên Azure: ' + az : 'Giọng cài trên máy — không dùng được để tạo file'}</small></div>`;
+    const play = document.createElement('button'); play.textContent = 'Nghe';
+    play.onclick = () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance($('#text').value); u.voice = v; u.lang = v.lang; u.rate = rate; speechSynthesis.speak(u); };
+    const pick = document.createElement('button'); pick.textContent = 'Chọn giọng này'; pick.className = 'pri'; pick.disabled = !az;
+    pick.onclick = () => { chosen = az; $('#result').innerHTML = `Giọng đã chọn: <code>${az}</code>`; };
+    row.append(play, pick); $('#list').append(row);
+  });
+}
+speechSynthesis.onvoiceschanged = render; render();
+</script>
+</body>
+</html>

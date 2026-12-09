@@ -1,0 +1,94 @@
+{
+  "id": "u01",
+  "group": "daily",
+  "title": "Chào hỏi và giới thiệu bản thân",
+  "title_en": "Greetings & Introductions",
+  "level": "A1",
+  "description": "Chào hỏi lịch sự, giới thiệu tên, nghề nghiệp, gia đình và sở thích.",
+  "icon": "handshake",
+  "vocabulary": [
+    {"id": "u01v01", "word": "introduce", "ipa": "/ˌɪntrəˈdjuːs/", "pos": "động từ", "meaning": "giới thiệu", "example": "Let me introduce my colleague, Mr. Lam.", "example_vi": "Để tôi giới thiệu đồng nghiệp của tôi, anh Lâm."},
+    {"id": "u01v02", "word": "colleague", "ipa": "/ˈkɒliːɡ/", "pos": "danh từ", "meaning": "đồng nghiệp", "example": "My colleagues and I have lunch together on Fridays.", "example_vi": "Tôi và các đồng nghiệp ăn trưa cùng nhau vào thứ Sáu."},
+    {"id": "u01v03", "word": "pleasure", "ipa": "/ˈpleʒə(r)/", "pos": "danh từ", "meaning": "niềm vinh hạnh, niềm vui", "example": "It's a pleasure to meet you.", "example_vi": "Rất hân hạnh được gặp anh/chị."},
+    {"id": "u01v04", "word": "surname", "ipa": "/ˈsɜːneɪm/", "pos": "danh từ", "meaning": "họ", "example": "My surname is Nguyen, and my first name is Hoa.", "example_vi": "Họ của tôi là Nguyễn, tên là Hoa."},
+    {"id": "u01v05", "word": "first name", "ipa": "/ˈfɜːst neɪm/", "pos": "danh từ", "meaning": "tên (gọi)", "example": "Please call me by my first name, Minh.", "example_vi": "Cứ gọi tôi bằng tên, Minh."},
+    {"id": "u01v06", "word": "occupation", "ipa": "/ˌɒkjuˈpeɪʃn/", "pos": "danh từ", "meaning": "nghề nghiệp", "example": "Please write your occupation on the form.", "example_vi": "Vui lòng ghi nghề nghiệp của bạn vào mẫu đơn."},
+    {"id": "u01v07", "word": "company", "ipa": "/ˈkʌmpəni/", "pos": "danh từ", "meaning": "công ty", "example": "I have worked for this company for fifteen years.", "example_vi": "Tôi đã làm việc cho công ty này mười lăm năm."},
+    {"id": "u01v08", "word": "department", "ipa": "/dɪˈpɑːtmənt/", "pos": "danh từ", "meaning": "phòng, ban", "example": "She works in the finance department.", "example_vi": "Chị ấy làm ở phòng tài chính."},
+    {"id": "u01v09", "word": "manager", "ipa": "/ˈmænɪdʒə(r)/", "pos": "danh từ", "meaning": "người quản lý, trưởng phòng", "example": "I'm the sales manager for the northern region.", "example_vi": "Tôi là trưởng phòng kinh doanh khu vực phía Bắc."},
+    {"id": "u01v10", "word": "accountant", "ipa": "/əˈkaʊntənt/", "pos": "danh từ", "meaning": "kế toán viên", "example": "My wife is an accountant at a bank.", "example_vi": "Vợ tôi là kế toán ở một ngân hàng."},
+    {"id": "u01v11", "word": "engineer", "ipa": "/ˌendʒɪˈnɪə(r)/", "pos": "danh từ", "meaning": "kỹ sư", "example": "He has been a civil engineer for twenty years.", "example_vi": "Anh ấy làm kỹ sư xây dựng đã hai mươi năm."},
+    {"id": "u01v12", "word": "hometown", "ipa": "/ˈhəʊmtaʊn/", "pos": "danh từ", "meaning": "quê nhà", "example": "My hometown is a small city near the sea.", "example_vi": "Quê tôi là một thành phố nhỏ gần biển."},
+    {"id": "u01v13", "word": "married", "ipa": "/ˈmærid/", "pos": "tính từ", "meaning": "đã kết hôn", "example": "I'm married with two children.", "example_vi": "Tôi đã lập gia đình và có hai con."},
+    {"id": "u01v14", "word": "retire", "ipa": "/rɪˈtaɪə(r)/", "pos": "động từ", "meaning": "nghỉ hưu", "example": "My father retired last year.", "example_vi": "Bố tôi đã nghỉ hưu năm ngoái."},
+    {"id": "u01v15", "word": "hobby", "ipa": "/ˈhɒbi/", "pos": "danh từ", "meaning": "sở thích", "example": "My hobby is gardening at the weekend.", "example_vi": "Sở thích của tôi là làm vườn vào cuối tuần."},
+    {"id": "u01v16", "word": "neighbour", "ipa": "/ˈneɪbə(r)/", "pos": "danh từ", "meaning": "hàng xóm", "example": "Our new neighbours are very friendly.", "example_vi": "Hàng xóm mới của chúng tôi rất thân thiện."},
+    {"id": "u01v17", "word": "nice", "ipa": "/naɪs/", "pos": "tính từ", "meaning": "tốt, dễ chịu", "example": "Nice to meet you, too.", "example_vi": "Tôi cũng rất vui được gặp anh/chị."},
+    {"id": "u01v18", "word": "nationality", "ipa": "/ˌnæʃəˈnæləti/", "pos": "danh từ", "meaning": "quốc tịch", "example": "What nationality is your business partner?", "example_vi": "Đối tác của anh mang quốc tịch nước nào?"},
+    {"id": "u01v19", "word": "business card", "ipa": "/ˈbɪznəs kɑːd/", "pos": "danh từ", "meaning": "danh thiếp", "example": "Here is my business card.", "example_vi": "Đây là danh thiếp của tôi."},
+    {"id": "u01v20", "word": "experience", "ipa": "/ɪkˈspɪəriəns/", "pos": "danh từ", "meaning": "kinh nghiệm", "example": "I have ten years of experience in logistics.", "example_vi": "Tôi có mười năm kinh nghiệm trong ngành hậu cần."},
+    {"id": "u01v21", "word": "responsible", "ipa": "/rɪˈspɒnsəbl/", "pos": "tính từ", "meaning": "chịu trách nhiệm", "example": "I'm responsible for training new staff.", "example_vi": "Tôi chịu trách nhiệm đào tạo nhân viên mới."},
+    {"id": "u01v22", "word": "currently", "ipa": "/ˈkʌrəntli/", "pos": "trạng từ", "meaning": "hiện tại, hiện nay", "example": "I'm currently working on a new project.", "example_vi": "Hiện tôi đang làm một dự án mới."},
+    {"id": "u01v23", "word": "originally", "ipa": "/əˈrɪdʒənəli/", "pos": "trạng từ", "meaning": "vốn dĩ, gốc là", "example": "I live in Hanoi, but I'm originally from Hue.", "example_vi": "Tôi sống ở Hà Nội nhưng quê gốc ở Huế."},
+    {"id": "u01v24", "word": "family", "ipa": "/ˈfæməli/", "pos": "danh từ", "meaning": "gia đình", "example": "I like spending Sunday with my family.", "example_vi": "Tôi thích dành ngày Chủ nhật cho gia đình."},
+    {"id": "u01v25", "word": "grandchild", "ipa": "/ˈɡræntʃaɪld/", "pos": "danh từ", "meaning": "cháu (của ông bà)", "example": "My first grandchild was born in May.", "example_vi": "Đứa cháu đầu tiên của tôi chào đời vào tháng Năm."},
+    {"id": "u01v26", "word": "recently", "ipa": "/ˈriːsntli/", "pos": "trạng từ", "meaning": "gần đây", "example": "I recently started learning English again.", "example_vi": "Gần đây tôi bắt đầu học lại tiếng Anh."},
+    {"id": "u01v27", "word": "weekend", "ipa": "/ˌwiːkˈend/", "pos": "danh từ", "meaning": "cuối tuần", "example": "What do you usually do at the weekend?", "example_vi": "Anh/chị thường làm gì vào cuối tuần?"},
+    {"id": "u01v28", "word": "remember", "ipa": "/rɪˈmembə(r)/", "pos": "động từ", "meaning": "nhớ", "example": "Sorry, I don't remember your name.", "example_vi": "Xin lỗi, tôi không nhớ tên anh/chị."}
+  ],
+  "lessons": [
+    {
+      "id": "u01l1",
+      "title": "Rất vui được gặp anh/chị",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u01v01", "u01v02", "u01v03", "u01v04", "u01v05", "u01v06", "u01v07", "u01v08", "u01v09", "u01v10", "u01v11", "u01v17", "u01v19", "u01v28"]},
+        {"type": "dialogue", "title": "Gặp đối tác lần đầu", "lines": [
+          {"speaker": "Mr. Hai", "en": "Good morning. I'm Hai, the sales manager.", "vi": "Chào buổi sáng. Tôi là Hải, trưởng phòng kinh doanh."},
+          {"speaker": "Ms. Clark", "en": "Good morning. I'm Sarah Clark. It's a pleasure to meet you.", "vi": "Chào buổi sáng. Tôi là Sarah Clark. Rất hân hạnh được gặp anh."},
+          {"speaker": "Mr. Hai", "en": "Nice to meet you, too. Here is my business card.", "vi": "Tôi cũng rất vui được gặp chị. Đây là danh thiếp của tôi."},
+          {"speaker": "Ms. Clark", "en": "Thank you. Which department are you in?", "vi": "Cảm ơn anh. Anh làm ở phòng nào?"},
+          {"speaker": "Mr. Hai", "en": "I'm in the sales department. Let me introduce my colleague, Ms. Thu.", "vi": "Tôi ở phòng kinh doanh. Để tôi giới thiệu đồng nghiệp của tôi, chị Thu."}
+        ]},
+        {"type": "grammar", "title": "Động từ to be: am / is / are", "explain": "Dùng 'am' với I, 'is' với he/she/it và một người, 'are' với you/we/they. Khi nói nghề nghiệp, thêm 'a' hoặc 'an' trước nghề: 'an' đứng trước nguyên âm (an engineer, an accountant).", "examples": [
+          {"en": "I am an engineer.", "vi": "Tôi là kỹ sư."},
+          {"en": "She is a manager.", "vi": "Chị ấy là quản lý."},
+          {"en": "They are my colleagues.", "vi": "Họ là đồng nghiệp của tôi."}
+        ]},
+        {"type": "fill", "sentence": "I ___ an accountant.", "options": ["am", "is", "are"], "answer": 0, "explain": "Chủ ngữ 'I' luôn đi với 'am'."},
+        {"type": "fill", "sentence": "My husband is ___ engineer.", "options": ["a", "an", "the"], "answer": 1, "explain": "'Engineer' bắt đầu bằng nguyên âm /e/, nên dùng 'an'."},
+        {"type": "choice", "question": "Đối tác nói: \"It's a pleasure to meet you.\" Bạn đáp lại thế nào cho lịch sự?", "options": ["Nice to meet you, too.", "Yes, it is.", "Me too pleasure."], "answer": 0, "explain": "Cách đáp tự nhiên là 'Nice to meet you, too.' (Tôi cũng rất vui được gặp anh/chị)."},
+        {"type": "order", "vi": "Để tôi giới thiệu đồng nghiệp của tôi.", "answer": "Let me introduce my colleague", "explain": "Cấu trúc: Let me + động từ nguyên mẫu + tân ngữ."},
+        {"type": "listen", "text": "Here is my business card.", "options": ["Đây là danh thiếp của tôi.", "Đây là thẻ ngân hàng của tôi.", "Tôi để quên danh thiếp."], "answer": 0, "explain": "'Business card' nghĩa là danh thiếp."},
+        {"type": "speak", "text": "Good morning. It's a pleasure to meet you.", "vi": "Chào buổi sáng. Rất hân hạnh được gặp anh/chị."}
+      ]
+    },
+    {
+      "id": "u01l2",
+      "title": "Nói về bản thân và gia đình",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u01v12", "u01v13", "u01v14", "u01v15", "u01v16", "u01v18", "u01v20", "u01v21", "u01v22", "u01v23", "u01v24", "u01v25", "u01v26", "u01v27"]},
+        {"type": "dialogue", "title": "Trò chuyện giờ nghỉ giải lao", "lines": [
+          {"speaker": "David", "en": "Where are you from, Lan?", "vi": "Chị Lan quê ở đâu?"},
+          {"speaker": "Lan", "en": "I live in Hanoi, but I'm originally from Hue.", "vi": "Tôi sống ở Hà Nội, nhưng quê gốc ở Huế."},
+          {"speaker": "David", "en": "Are you married?", "vi": "Chị đã lập gia đình chưa?"},
+          {"speaker": "Lan", "en": "Yes, I'm married with two children. My son is at university.", "vi": "Rồi, tôi đã lập gia đình và có hai con. Con trai tôi đang học đại học."},
+          {"speaker": "David", "en": "What do you do at the weekend?", "vi": "Cuối tuần chị thường làm gì?"},
+          {"speaker": "Lan", "en": "I enjoy gardening, and I recently started learning English again.", "vi": "Tôi thích làm vườn, và gần đây tôi bắt đầu học lại tiếng Anh."}
+        ]},
+        {"type": "grammar", "title": "Thì hiện tại đơn cho thói quen", "explain": "Dùng hiện tại đơn để nói việc thường làm. Với he/she/it, thêm -s hoặc -es vào động từ (work → works, watch → watches). Sau 'enjoy' và 'like', động từ thường thêm -ing.", "examples": [
+          {"en": "I work in a bank.", "vi": "Tôi làm ở ngân hàng."},
+          {"en": "My wife teaches maths.", "vi": "Vợ tôi dạy toán."},
+          {"en": "We enjoy walking in the park.", "vi": "Chúng tôi thích đi bộ trong công viên."}
+        ]},
+        {"type": "fill", "sentence": "My father ___ in a hospital.", "options": ["work", "works", "working"], "answer": 1, "explain": "Chủ ngữ là 'my father' (he), nên động từ thêm -s: works."},
+        {"type": "fill", "sentence": "I enjoy ___ with my grandchildren.", "options": ["play", "plays", "playing"], "answer": 2, "explain": "Sau 'enjoy', động từ dùng dạng -ing."},
+        {"type": "choice", "question": "\"I'm originally from Hue\" nghĩa là gì?", "options": ["Tôi gốc người Huế.", "Tôi vừa đi Huế về.", "Tôi muốn đến Huế."], "answer": 0, "explain": "'Originally from' dùng để nói quê gốc."},
+        {"type": "order", "vi": "Tôi chịu trách nhiệm đào tạo nhân viên mới.", "answer": "I am responsible for training new staff", "explain": "Cấu trúc: be responsible for + V-ing."},
+        {"type": "listen", "text": "I'm married with two children.", "options": ["Tôi đã lập gia đình và có hai con.", "Tôi có hai người anh em.", "Tôi chưa lập gia đình."], "answer": 0, "explain": "'Married with two children' = đã có gia đình và hai con."},
+        {"type": "speak", "text": "I live in Hanoi, but I'm originally from Hue.", "vi": "Tôi sống ở Hà Nội, nhưng quê gốc ở Huế."}
+      ]
+    }
+  ]
+}

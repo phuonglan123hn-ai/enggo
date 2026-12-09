@@ -1,0 +1,1 @@
+﻿Đặt file ghi âm giọng male vào đây, đặt tên theo cột 'file' trong audio_script.csv (ví dụ 79185236.mp3). Xem RECORDING_GUIDE.md.

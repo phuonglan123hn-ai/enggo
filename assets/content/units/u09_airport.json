@@ -1,0 +1,93 @@
+{
+  "id": "u09",
+  "group": "travel",
+  "title": "Sân bay",
+  "title_en": "At the Airport",
+  "level": "A2",
+  "description": "Làm thủ tục, qua cửa an ninh và xuất nhập cảnh, xử lý khi chuyến bay bị trễ.",
+  "icon": "flight",
+  "vocabulary": [
+    {"id": "u09v01", "word": "passport", "ipa": "/ˈpɑːspɔːt/", "pos": "danh từ", "meaning": "hộ chiếu", "example": "May I see your passport, please?", "example_vi": "Cho tôi xem hộ chiếu của anh/chị."},
+    {"id": "u09v02", "word": "boarding pass", "ipa": "/ˈbɔːdɪŋ pɑːs/", "pos": "danh từ", "meaning": "thẻ lên máy bay", "example": "Here is your boarding pass. Your gate is 12.", "example_vi": "Thẻ lên máy bay của anh/chị đây. Cửa số 12."},
+    {"id": "u09v03", "word": "check in", "ipa": "/ˌtʃek ˈɪn/", "pos": "cụm động từ", "meaning": "làm thủ tục (lên máy bay, nhận phòng)", "example": "Where do I check in for the flight to Sydney?", "example_vi": "Tôi làm thủ tục cho chuyến bay đi Sydney ở đâu?"},
+    {"id": "u09v04", "word": "luggage", "ipa": "/ˈlʌɡɪdʒ/", "pos": "danh từ", "meaning": "hành lý", "example": "How many pieces of luggage do you have?", "example_vi": "Anh/chị có mấy kiện hành lý?"},
+    {"id": "u09v05", "word": "hand luggage", "ipa": "/ˈhænd lʌɡɪdʒ/", "pos": "danh từ", "meaning": "hành lý xách tay", "example": "I only have hand luggage.", "example_vi": "Tôi chỉ có hành lý xách tay."},
+    {"id": "u09v06", "word": "departure", "ipa": "/dɪˈpɑːtʃə(r)/", "pos": "danh từ", "meaning": "sự khởi hành, chuyến đi", "example": "Please check the departure board.", "example_vi": "Vui lòng xem bảng giờ khởi hành."},
+    {"id": "u09v07", "word": "arrival", "ipa": "/əˈraɪvl/", "pos": "danh từ", "meaning": "sự đến, chuyến đến", "example": "I'll meet you in the arrivals hall.", "example_vi": "Tôi sẽ đón anh/chị ở sảnh đến."},
+    {"id": "u09v08", "word": "gate", "ipa": "/ɡeɪt/", "pos": "danh từ", "meaning": "cửa ra máy bay", "example": "The gate closes twenty minutes before departure.", "example_vi": "Cửa ra máy bay đóng hai mươi phút trước giờ khởi hành."},
+    {"id": "u09v09", "word": "delay", "ipa": "/dɪˈleɪ/", "pos": "danh từ, động từ", "meaning": "sự chậm trễ; hoãn", "example": "Our flight is delayed by two hours.", "example_vi": "Chuyến bay của chúng tôi bị trễ hai tiếng."},
+    {"id": "u09v10", "word": "cancel", "ipa": "/ˈkænsl/", "pos": "động từ", "meaning": "hủy", "example": "The flight was cancelled because of the storm.", "example_vi": "Chuyến bay bị hủy vì bão."},
+    {"id": "u09v11", "word": "flight", "ipa": "/flaɪt/", "pos": "danh từ", "meaning": "chuyến bay", "example": "What time is your flight?", "example_vi": "Chuyến bay của anh/chị lúc mấy giờ?"},
+    {"id": "u09v12", "word": "aisle seat", "ipa": "/ˈaɪl siːt/", "pos": "danh từ", "meaning": "ghế cạnh lối đi", "example": "Could I have an aisle seat, please?", "example_vi": "Cho tôi ghế cạnh lối đi được không?"},
+    {"id": "u09v13", "word": "window seat", "ipa": "/ˈwɪndəʊ siːt/", "pos": "danh từ", "meaning": "ghế cạnh cửa sổ", "example": "My wife prefers a window seat.", "example_vi": "Vợ tôi thích ghế cạnh cửa sổ hơn."},
+    {"id": "u09v14", "word": "security check", "ipa": "/sɪˈkjʊərəti tʃek/", "pos": "danh từ", "meaning": "kiểm tra an ninh", "example": "Please remove your laptop at the security check.", "example_vi": "Vui lòng lấy máy tính xách tay ra khi kiểm tra an ninh."},
+    {"id": "u09v15", "word": "customs", "ipa": "/ˈkʌstəmz/", "pos": "danh từ", "meaning": "hải quan", "example": "We went through customs quickly.", "example_vi": "Chúng tôi qua hải quan khá nhanh."},
+    {"id": "u09v16", "word": "immigration", "ipa": "/ˌɪmɪˈɡreɪʃn/", "pos": "danh từ", "meaning": "xuất nhập cảnh", "example": "There was a long queue at immigration.", "example_vi": "Hàng chờ ở quầy nhập cảnh rất dài."},
+    {"id": "u09v17", "word": "visa", "ipa": "/ˈviːzə/", "pos": "danh từ", "meaning": "thị thực", "example": "Do I need a visa for Australia?", "example_vi": "Tôi có cần thị thực đi Úc không?"},
+    {"id": "u09v18", "word": "declare", "ipa": "/dɪˈkleə(r)/", "pos": "động từ", "meaning": "khai báo (hải quan)", "example": "Do you have anything to declare?", "example_vi": "Anh/chị có gì cần khai báo không?"},
+    {"id": "u09v19", "word": "connecting flight", "ipa": "/kəˌnektɪŋ ˈflaɪt/", "pos": "danh từ", "meaning": "chuyến bay nối chuyến", "example": "I'm worried about missing my connecting flight.", "example_vi": "Tôi lo bị lỡ chuyến bay nối chuyến."},
+    {"id": "u09v20", "word": "baggage claim", "ipa": "/ˈbæɡɪdʒ kleɪm/", "pos": "danh từ", "meaning": "khu nhận hành lý", "example": "Where is the baggage claim area?", "example_vi": "Khu nhận hành lý ở đâu?"},
+    {"id": "u09v21", "word": "overweight", "ipa": "/ˌəʊvəˈweɪt/", "pos": "tính từ", "meaning": "quá cân", "example": "Your suitcase is three kilos overweight.", "example_vi": "Va li của anh/chị quá cân ba ký."},
+    {"id": "u09v22", "word": "board", "ipa": "/bɔːd/", "pos": "động từ", "meaning": "lên (máy bay, tàu)", "example": "Passengers can now board the plane.", "example_vi": "Hành khách bây giờ có thể lên máy bay."},
+    {"id": "u09v23", "word": "terminal", "ipa": "/ˈtɜːmɪnl/", "pos": "danh từ", "meaning": "nhà ga (sân bay)", "example": "International flights leave from Terminal 2.", "example_vi": "Chuyến bay quốc tế khởi hành từ Nhà ga 2."},
+    {"id": "u09v24", "word": "announcement", "ipa": "/əˈnaʊnsmənt/", "pos": "danh từ", "meaning": "thông báo", "example": "Please listen to the announcements.", "example_vi": "Vui lòng lắng nghe các thông báo."},
+    {"id": "u09v25", "word": "destination", "ipa": "/ˌdestɪˈneɪʃn/", "pos": "danh từ", "meaning": "điểm đến", "example": "What is your final destination?", "example_vi": "Điểm đến cuối cùng của anh/chị là đâu?"},
+    {"id": "u09v26", "word": "return ticket", "ipa": "/rɪˌtɜːn ˈtɪkɪt/", "pos": "danh từ", "meaning": "vé khứ hồi", "example": "A return ticket is cheaper than two one-way tickets.", "example_vi": "Vé khứ hồi rẻ hơn hai vé một chiều."},
+    {"id": "u09v27", "word": "seatbelt", "ipa": "/ˈsiːtbelt/", "pos": "danh từ", "meaning": "dây an toàn", "example": "Please fasten your seatbelt.", "example_vi": "Vui lòng thắt dây an toàn."},
+    {"id": "u09v28", "word": "currency exchange", "ipa": "/ˈkʌrənsi ɪksˌtʃeɪndʒ/", "pos": "danh từ", "meaning": "quầy đổi tiền", "example": "Is there a currency exchange in the airport?", "example_vi": "Trong sân bay có quầy đổi tiền không?"}
+  ],
+  "lessons": [
+    {
+      "id": "u09l1",
+      "title": "Làm thủ tục lên máy bay",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u09v01", "u09v02", "u09v03", "u09v04", "u09v05", "u09v06", "u09v08", "u09v11", "u09v12", "u09v13", "u09v14", "u09v21", "u09v22", "u09v23"]},
+        {"type": "dialogue", "title": "Tại quầy làm thủ tục", "lines": [
+          {"speaker": "Agent", "en": "Good morning. May I see your passport, please?", "vi": "Chào buổi sáng. Cho tôi xem hộ chiếu của anh."},
+          {"speaker": "Mr. Hung", "en": "Here you are. I'm flying to Melbourne.", "vi": "Đây ạ. Tôi bay đi Melbourne."},
+          {"speaker": "Agent", "en": "How many bags are you checking in?", "vi": "Anh ký gửi mấy túi hành lý?"},
+          {"speaker": "Mr. Hung", "en": "Just one suitcase. And this is my hand luggage.", "vi": "Chỉ một va li. Còn đây là hành lý xách tay."},
+          {"speaker": "Agent", "en": "Would you like a window seat or an aisle seat?", "vi": "Anh muốn ghế cạnh cửa sổ hay cạnh lối đi?"},
+          {"speaker": "Mr. Hung", "en": "An aisle seat, please. What time do we board?", "vi": "Cạnh lối đi. Mấy giờ thì lên máy bay?"},
+          {"speaker": "Agent", "en": "Boarding starts at 9:15 at Gate 12. Here is your boarding pass.", "vi": "Lên máy bay lúc 9 giờ 15 tại cửa 12. Thẻ lên máy bay của anh đây."}
+        ]},
+        {"type": "grammar", "title": "Hỏi thông tin: Where is...? / What time...?", "explain": "'Where is + nơi chốn?' để hỏi vị trí. 'What time does + sự việc + động từ?' để hỏi giờ. Thêm 'Excuse me' ở đầu câu để lịch sự hơn khi hỏi người lạ.", "examples": [
+          {"en": "Excuse me, where is Gate 12?", "vi": "Xin lỗi, cửa 12 ở đâu?"},
+          {"en": "What time does the flight leave?", "vi": "Chuyến bay khởi hành lúc mấy giờ?"}
+        ]},
+        {"type": "fill", "sentence": "What time ___ boarding start?", "options": ["does", "do", "is"], "answer": 0, "explain": "'Boarding' là danh từ số ít, nên dùng 'does' trong câu hỏi thì hiện tại đơn."},
+        {"type": "choice", "question": "Nhân viên hỏi \"How many bags are you checking in?\" Họ hỏi gì?", "options": ["Anh/chị ký gửi mấy túi hành lý?", "Anh/chị có mấy hộ chiếu?", "Anh/chị đi mấy người?"], "answer": 0, "explain": "'Check in bags' = ký gửi hành lý."},
+        {"type": "order", "vi": "Cho tôi ghế cạnh lối đi được không?", "answer": "Could I have an aisle seat please", "explain": "Chữ 's' trong 'aisle' câm: đọc là /aɪl/."},
+        {"type": "listen", "text": "Your suitcase is three kilos overweight.", "options": ["Va li của anh/chị quá cân ba ký.", "Va li của anh/chị bị hỏng.", "Anh/chị được mang thêm ba ký."], "answer": 0, "explain": "'Overweight' = quá cân."},
+        {"type": "speak", "text": "Excuse me, where is Gate 12?", "vi": "Xin lỗi, cửa 12 ở đâu?"}
+      ]
+    },
+    {
+      "id": "u09l2",
+      "title": "Nhập cảnh và khi chuyến bay bị trễ",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u09v07", "u09v09", "u09v10", "u09v15", "u09v16", "u09v17", "u09v18", "u09v19", "u09v20", "u09v24", "u09v25", "u09v26", "u09v27", "u09v28"]},
+        {"type": "dialogue", "title": "Tại quầy nhập cảnh", "lines": [
+          {"speaker": "Officer", "en": "What is the purpose of your visit?", "vi": "Mục đích chuyến đi của bà là gì?"},
+          {"speaker": "Mrs. Nga", "en": "I'm here on holiday. I'm visiting my daughter.", "vi": "Tôi đi du lịch. Tôi đến thăm con gái."},
+          {"speaker": "Officer", "en": "How long will you stay?", "vi": "Bà sẽ ở lại bao lâu?"},
+          {"speaker": "Mrs. Nga", "en": "Three weeks. I have a return ticket.", "vi": "Ba tuần. Tôi có vé khứ hồi."},
+          {"speaker": "Officer", "en": "Do you have anything to declare?", "vi": "Bà có gì cần khai báo không?"},
+          {"speaker": "Mrs. Nga", "en": "No, nothing. Just clothes and some gifts.", "vi": "Không, không có gì. Chỉ quần áo và vài món quà."}
+        ]},
+        {"type": "grammar", "title": "Have to: phải làm gì", "explain": "'Have to + động từ' = phải làm gì (do quy định hoặc hoàn cảnh). Câu hỏi: 'Do I have to...?' Với he/she dùng 'has to'. Câu này rất hữu ích để hỏi về thủ tục.", "examples": [
+          {"en": "Do I have to pay for extra luggage?", "vi": "Tôi có phải trả tiền hành lý quá cước không?"},
+          {"en": "You have to fill in this form.", "vi": "Anh/chị phải điền vào mẫu đơn này."},
+          {"en": "She has to change planes in Singapore.", "vi": "Bà ấy phải đổi máy bay ở Singapore."}
+        ]},
+        {"type": "fill", "sentence": "Do I ___ to show my visa here?", "options": ["have", "has", "having"], "answer": 0, "explain": "Câu hỏi với 'Do I' → động từ nguyên mẫu 'have to'."},
+        {"type": "choice", "question": "Bạn nghe thông báo: \"Flight VN 781 has been cancelled.\" Nghĩa là:", "options": ["Chuyến bay VN 781 đã bị hủy.", "Chuyến bay VN 781 bị trễ.", "Chuyến bay VN 781 đổi cửa."], "answer": 0, "explain": "'Cancelled' = bị hủy; 'delayed' = bị trễ."},
+        {"type": "order", "vi": "Tôi lo bị lỡ chuyến bay nối chuyến.", "answer": "I am worried about missing my connecting flight", "explain": "'Be worried about + V-ing' = lo lắng về việc gì."},
+        {"type": "listen", "text": "What is the purpose of your visit?", "options": ["Mục đích chuyến đi của anh/chị là gì?", "Anh/chị sẽ ở đâu?", "Anh/chị đi cùng ai?"], "answer": 0, "explain": "'Purpose' = mục đích. Có thể trả lời: 'I'm here on holiday / on business.'"},
+        {"type": "speak", "text": "I'm here on holiday. I'm visiting my daughter.", "vi": "Tôi đi du lịch. Tôi đến thăm con gái."}
+      ]
+    }
+  ]
+}

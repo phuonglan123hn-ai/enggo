@@ -1,0 +1,91 @@
+{
+  "id": "u05",
+  "group": "work",
+  "title": "Họp và trao đổi ý kiến",
+  "title_en": "Meetings & Opinions",
+  "level": "A2",
+  "description": "Mở đầu và điều phối cuộc họp, nêu ý kiến, đồng ý và phản đối một cách lịch sự.",
+  "icon": "meeting",
+  "vocabulary": [
+    {"id": "u05v01", "word": "agenda", "ipa": "/əˈdʒendə/", "pos": "danh từ", "meaning": "chương trình họp", "example": "There are three items on today's agenda.", "example_vi": "Chương trình họp hôm nay có ba nội dung."},
+    {"id": "u05v02", "word": "attend", "ipa": "/əˈtend/", "pos": "động từ", "meaning": "tham dự", "example": "Ten people will attend the meeting.", "example_vi": "Sẽ có mười người tham dự cuộc họp."},
+    {"id": "u05v03", "word": "chair", "ipa": "/tʃeə(r)/", "pos": "động từ", "meaning": "chủ trì (cuộc họp)", "example": "Ms. Ha will chair the meeting today.", "example_vi": "Hôm nay chị Hà sẽ chủ trì cuộc họp."},
+    {"id": "u05v04", "word": "opinion", "ipa": "/əˈpɪnjən/", "pos": "danh từ", "meaning": "ý kiến, quan điểm", "example": "In my opinion, we need more time.", "example_vi": "Theo tôi, chúng ta cần thêm thời gian."},
+    {"id": "u05v05", "word": "agree", "ipa": "/əˈɡriː/", "pos": "động từ", "meaning": "đồng ý", "example": "I completely agree with you.", "example_vi": "Tôi hoàn toàn đồng ý với anh/chị."},
+    {"id": "u05v06", "word": "disagree", "ipa": "/ˌdɪsəˈɡriː/", "pos": "động từ", "meaning": "không đồng ý", "example": "I'm afraid I disagree with that idea.", "example_vi": "Tôi e là tôi không đồng ý với ý đó."},
+    {"id": "u05v07", "word": "suggest", "ipa": "/səˈdʒest/", "pos": "động từ", "meaning": "đề xuất, gợi ý", "example": "I suggest we start with the budget.", "example_vi": "Tôi đề xuất chúng ta bắt đầu với ngân sách."},
+    {"id": "u05v08", "word": "point", "ipa": "/pɔɪnt/", "pos": "danh từ", "meaning": "ý, luận điểm", "example": "That's a good point.", "example_vi": "Ý đó hay đấy."},
+    {"id": "u05v09", "word": "clarify", "ipa": "/ˈklærəfaɪ/", "pos": "động từ", "meaning": "làm rõ", "example": "Could you clarify what you mean?", "example_vi": "Anh/chị có thể làm rõ ý mình không?"},
+    {"id": "u05v10", "word": "summarise", "ipa": "/ˈsʌməraɪz/", "pos": "động từ", "meaning": "tóm tắt", "example": "Let me summarise the main points.", "example_vi": "Để tôi tóm tắt các ý chính."},
+    {"id": "u05v11", "word": "decision", "ipa": "/dɪˈsɪʒn/", "pos": "danh từ", "meaning": "quyết định", "example": "We need to make a decision today.", "example_vi": "Chúng ta cần ra quyết định trong hôm nay."},
+    {"id": "u05v12", "word": "deadline", "ipa": "/ˈdedlaɪn/", "pos": "danh từ", "meaning": "hạn chót", "example": "The deadline for the report is Friday.", "example_vi": "Hạn nộp báo cáo là thứ Sáu."},
+    {"id": "u05v13", "word": "action item", "ipa": "/ˈækʃn ˌaɪtəm/", "pos": "danh từ", "meaning": "đầu việc cần làm (sau họp)", "example": "Let's go through the action items.", "example_vi": "Chúng ta cùng điểm lại các đầu việc cần làm."},
+    {"id": "u05v14", "word": "follow up", "ipa": "/ˌfɒləʊ ˈʌp/", "pos": "cụm động từ", "meaning": "theo dõi, xử lý tiếp", "example": "I'll follow up with the supplier tomorrow.", "example_vi": "Ngày mai tôi sẽ liên hệ tiếp với nhà cung cấp."},
+    {"id": "u05v15", "word": "proposal", "ipa": "/prəˈpəʊzl/", "pos": "danh từ", "meaning": "đề xuất, bản đề xuất", "example": "We discussed the new proposal.", "example_vi": "Chúng tôi đã thảo luận bản đề xuất mới."},
+    {"id": "u05v16", "word": "concern", "ipa": "/kənˈsɜːn/", "pos": "danh từ", "meaning": "mối lo ngại", "example": "My main concern is the cost.", "example_vi": "Điều tôi lo ngại nhất là chi phí."},
+    {"id": "u05v17", "word": "priority", "ipa": "/praɪˈɒrəti/", "pos": "danh từ", "meaning": "ưu tiên", "example": "Customer safety is our top priority.", "example_vi": "An toàn của khách hàng là ưu tiên hàng đầu."},
+    {"id": "u05v18", "word": "minutes", "ipa": "/ˈmɪnɪts/", "pos": "danh từ", "meaning": "biên bản cuộc họp", "example": "Who is taking the minutes today?", "example_vi": "Hôm nay ai ghi biên bản?"},
+    {"id": "u05v19", "word": "participant", "ipa": "/pɑːˈtɪsɪpənt/", "pos": "danh từ", "meaning": "người tham dự", "example": "All participants received the agenda.", "example_vi": "Tất cả người tham dự đã nhận chương trình họp."},
+    {"id": "u05v20", "word": "brainstorm", "ipa": "/ˈbreɪnstɔːm/", "pos": "động từ", "meaning": "cùng động não, góp ý tưởng", "example": "Let's brainstorm some ideas for the event.", "example_vi": "Hãy cùng đưa ra ý tưởng cho sự kiện."},
+    {"id": "u05v21", "word": "consensus", "ipa": "/kənˈsensəs/", "pos": "danh từ", "meaning": "sự đồng thuận", "example": "We reached a consensus after a long discussion.", "example_vi": "Sau một hồi thảo luận, chúng tôi đã đạt được đồng thuận."},
+    {"id": "u05v22", "word": "postpone", "ipa": "/pəˈspəʊn/", "pos": "động từ", "meaning": "hoãn lại", "example": "The meeting has been postponed until next week.", "example_vi": "Cuộc họp đã được hoãn sang tuần sau."},
+    {"id": "u05v23", "word": "interrupt", "ipa": "/ˌɪntəˈrʌpt/", "pos": "động từ", "meaning": "ngắt lời", "example": "Sorry to interrupt, but may I add something?", "example_vi": "Xin lỗi đã ngắt lời, tôi có thể bổ sung một chút không?"},
+    {"id": "u05v24", "word": "on track", "ipa": "/ɒn ˈtræk/", "pos": "cụm từ", "meaning": "đúng tiến độ", "example": "The project is on track.", "example_vi": "Dự án đang đúng tiến độ."},
+    {"id": "u05v25", "word": "update", "ipa": "/ˈʌpdeɪt/", "pos": "danh từ", "meaning": "thông tin cập nhật", "example": "Can you give us a quick update?", "example_vi": "Anh/chị cập nhật nhanh cho mọi người được không?"},
+    {"id": "u05v26", "word": "objective", "ipa": "/əbˈdʒektɪv/", "pos": "danh từ", "meaning": "mục tiêu", "example": "The objective of this meeting is to agree on a plan.", "example_vi": "Mục tiêu của cuộc họp này là thống nhất kế hoạch."},
+    {"id": "u05v27", "word": "feedback", "ipa": "/ˈfiːdbæk/", "pos": "danh từ", "meaning": "ý kiến phản hồi", "example": "Thank you for your feedback.", "example_vi": "Cảm ơn ý kiến phản hồi của anh/chị."},
+    {"id": "u05v28", "word": "assign", "ipa": "/əˈsaɪn/", "pos": "động từ", "meaning": "giao (việc)", "example": "I'll assign this task to Minh.", "example_vi": "Tôi sẽ giao việc này cho Minh."}
+  ],
+  "lessons": [
+    {
+      "id": "u05l1",
+      "title": "Mở đầu và nêu ý kiến",
+      "minutes": 9,
+      "steps": [
+        {"type": "vocab", "words": ["u05v01", "u05v02", "u05v03", "u05v04", "u05v05", "u05v06", "u05v07", "u05v08", "u05v15", "u05v16", "u05v19", "u05v23", "u05v26", "u05v27"]},
+        {"type": "dialogue", "title": "Họp phòng hằng tuần", "lines": [
+          {"speaker": "Ms. Ha", "en": "Good morning, everyone. Shall we get started? The objective today is to agree on the marketing plan.", "vi": "Chào buổi sáng mọi người. Chúng ta bắt đầu nhé? Mục tiêu hôm nay là thống nhất kế hoạch marketing."},
+          {"speaker": "Ms. Ha", "en": "Tom, what's your opinion on the new proposal?", "vi": "Tom, anh nghĩ sao về bản đề xuất mới?"},
+          {"speaker": "Tom", "en": "I think it's a good idea, but my main concern is the cost.", "vi": "Tôi nghĩ đó là ý tưởng tốt, nhưng điều tôi lo nhất là chi phí."},
+          {"speaker": "Mr. Duc", "en": "Sorry to interrupt. I agree with Tom. Maybe we could start with a smaller budget.", "vi": "Xin lỗi đã ngắt lời. Tôi đồng ý với Tom. Có lẽ ta nên bắt đầu với ngân sách nhỏ hơn."},
+          {"speaker": "Ms. Ha", "en": "That's a good point. Does anyone disagree?", "vi": "Ý đó hay. Có ai không đồng ý không?"}
+        ]},
+        {"type": "grammar", "title": "Nêu ý kiến lịch sự", "explain": "Để nêu ý kiến: 'I think...', 'In my opinion,...'. Để đồng ý: 'I agree with you', 'That's a good point'. Để phản đối nhẹ nhàng, thêm từ làm mềm: 'I'm not sure I agree', 'I see your point, but...'. Người nói tiếng Anh trong công việc hiếm khi nói thẳng 'You are wrong'.", "examples": [
+          {"en": "In my opinion, we should wait.", "vi": "Theo tôi, chúng ta nên chờ."},
+          {"en": "I see your point, but the deadline is very close.", "vi": "Tôi hiểu ý anh/chị, nhưng hạn chót đã rất gần."},
+          {"en": "I'm not sure I agree with that.", "vi": "Tôi không chắc là mình đồng ý với điều đó."}
+        ]},
+        {"type": "choice", "question": "Bạn không đồng ý với sếp nhưng muốn giữ lịch sự. Bạn nói:", "options": ["I see your point, but I have a concern about the cost.", "You are wrong.", "No, that's bad."], "answer": 0, "explain": "'I see your point, but...' ghi nhận ý người khác trước khi nêu quan điểm, rất lịch sự."},
+        {"type": "fill", "sentence": "I completely ___ with you.", "options": ["agree", "am agree", "agreeing"], "answer": 0, "explain": "'Agree' là động từ, không dùng 'am agree'. Nói: I agree with you."},
+        {"type": "order", "vi": "Theo tôi, chúng ta cần thêm thời gian.", "answer": "In my opinion we need more time", "explain": "'In my opinion' đặt ở đầu câu, thường có dấu phẩy sau đó."},
+        {"type": "listen", "text": "Sorry to interrupt, but may I add something?", "options": ["Xin lỗi đã ngắt lời, tôi bổ sung một chút được không?", "Xin lỗi, tôi phải về sớm.", "Xin lỗi, tôi không đồng ý."], "answer": 0, "explain": "Câu này giúp bạn xin phát biểu lịch sự giữa cuộc họp."},
+        {"type": "speak", "text": "That's a good point, but my main concern is the cost.", "vi": "Ý đó hay, nhưng điều tôi lo nhất là chi phí."}
+      ]
+    },
+    {
+      "id": "u05l2",
+      "title": "Làm rõ và kết thúc cuộc họp",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u05v09", "u05v10", "u05v11", "u05v12", "u05v13", "u05v14", "u05v17", "u05v18", "u05v20", "u05v21", "u05v22", "u05v24", "u05v25", "u05v28"]},
+        {"type": "dialogue", "title": "Chốt việc cuối buổi họp", "lines": [
+          {"speaker": "Ms. Ha", "en": "We're almost out of time. Let me summarise what we've decided.", "vi": "Chúng ta sắp hết giờ. Để tôi tóm tắt những gì đã quyết định."},
+          {"speaker": "Mr. Duc", "en": "Sorry, could you clarify the deadline for the report?", "vi": "Xin lỗi, chị làm rõ giúp hạn chót của báo cáo được không?"},
+          {"speaker": "Ms. Ha", "en": "Of course. The deadline is next Friday. Duc, I'll assign the report to you.", "vi": "Được. Hạn chót là thứ Sáu tuần sau. Đức, tôi giao báo cáo cho anh."},
+          {"speaker": "Mr. Duc", "en": "No problem. I'll follow up with the sales team.", "vi": "Không vấn đề gì. Tôi sẽ trao đổi tiếp với nhóm bán hàng."},
+          {"speaker": "Ms. Ha", "en": "Great. Lan will send the minutes this afternoon. Thank you all for coming.", "vi": "Tốt. Chiều nay Lan sẽ gửi biên bản. Cảm ơn mọi người đã tham dự."}
+        ]},
+        {"type": "grammar", "title": "Đề xuất với Let's / Shall we / Could you", "explain": "'Let's + động từ' = chúng ta hãy... 'Shall we + động từ?' = chúng ta... nhé? 'Could you + động từ?' = nhờ ai đó làm gì. Đây là ba cấu trúc rất hay dùng để điều phối cuộc họp.", "examples": [
+          {"en": "Let's move on to the next item.", "vi": "Chúng ta chuyển sang nội dung tiếp theo."},
+          {"en": "Shall we take a short break?", "vi": "Chúng ta nghỉ giải lao một chút nhé?"},
+          {"en": "Could you send me the minutes?", "vi": "Anh/chị gửi tôi biên bản họp được không?"}
+        ]},
+        {"type": "fill", "sentence": "Let's ___ on to the next item.", "options": ["move", "moving", "to move"], "answer": 0, "explain": "Sau 'Let's' là động từ nguyên mẫu không 'to'."},
+        {"type": "choice", "question": "\"The project is on track\" nghĩa là:", "options": ["Dự án đang đúng tiến độ.", "Dự án bị chậm.", "Dự án đã bị hủy."], "answer": 0, "explain": "'On track' = đúng kế hoạch, đúng tiến độ."},
+        {"type": "order", "vi": "Để tôi tóm tắt các ý chính.", "answer": "Let me summarise the main points", "explain": "'Let me + động từ' = để tôi làm gì đó."},
+        {"type": "listen", "text": "The meeting has been postponed until next week.", "options": ["Cuộc họp đã được hoãn sang tuần sau.", "Cuộc họp sẽ diễn ra sớm hơn.", "Cuộc họp đã kết thúc."], "answer": 0, "explain": "'Postpone' = hoãn lại."},
+        {"type": "speak", "text": "Sorry, could you clarify the deadline?", "vi": "Xin lỗi, anh/chị làm rõ giúp hạn chót được không?"}
+      ]
+    }
+  ]
+}

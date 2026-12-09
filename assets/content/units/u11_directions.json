@@ -1,0 +1,93 @@
+{
+  "id": "u11",
+  "group": "travel",
+  "title": "Hỏi đường",
+  "title_en": "Asking for Directions",
+  "level": "A1",
+  "description": "Hỏi và hiểu chỉ đường, dùng phương tiện công cộng, mô tả vị trí.",
+  "icon": "map",
+  "vocabulary": [
+    {"id": "u11v01", "word": "turn left", "ipa": "/tɜːn ˈleft/", "pos": "cụm động từ", "meaning": "rẽ trái", "example": "Turn left at the traffic lights.", "example_vi": "Rẽ trái ở chỗ đèn giao thông."},
+    {"id": "u11v02", "word": "turn right", "ipa": "/tɜːn ˈraɪt/", "pos": "cụm động từ", "meaning": "rẽ phải", "example": "Turn right after the bank.", "example_vi": "Rẽ phải sau ngân hàng."},
+    {"id": "u11v03", "word": "go straight on", "ipa": "/ɡəʊ ˌstreɪt ˈɒn/", "pos": "cụm động từ", "meaning": "đi thẳng", "example": "Go straight on for about 200 metres.", "example_vi": "Đi thẳng khoảng 200 mét."},
+    {"id": "u11v04", "word": "corner", "ipa": "/ˈkɔːnə(r)/", "pos": "danh từ", "meaning": "góc đường", "example": "The café is on the corner.", "example_vi": "Quán cà phê ở ngay góc đường."},
+    {"id": "u11v05", "word": "crossroads", "ipa": "/ˈkrɒsrəʊdz/", "pos": "danh từ", "meaning": "ngã tư", "example": "Turn left at the crossroads.", "example_vi": "Rẽ trái ở ngã tư."},
+    {"id": "u11v06", "word": "traffic lights", "ipa": "/ˈtræfɪk laɪts/", "pos": "danh từ", "meaning": "đèn giao thông", "example": "Stop at the traffic lights.", "example_vi": "Dừng lại ở đèn giao thông."},
+    {"id": "u11v07", "word": "opposite", "ipa": "/ˈɒpəzɪt/", "pos": "giới từ", "meaning": "đối diện", "example": "The pharmacy is opposite the post office.", "example_vi": "Hiệu thuốc nằm đối diện bưu điện."},
+    {"id": "u11v08", "word": "next to", "ipa": "/ˈnekst tə/", "pos": "giới từ", "meaning": "bên cạnh", "example": "The hotel is next to the station.", "example_vi": "Khách sạn ở bên cạnh nhà ga."},
+    {"id": "u11v09", "word": "between", "ipa": "/bɪˈtwiːn/", "pos": "giới từ", "meaning": "ở giữa", "example": "The bank is between the cinema and the park.", "example_vi": "Ngân hàng nằm giữa rạp chiếu phim và công viên."},
+    {"id": "u11v10", "word": "block", "ipa": "/blɒk/", "pos": "danh từ", "meaning": "dãy phố, khối nhà", "example": "It's two blocks from here.", "example_vi": "Cách đây hai dãy phố."},
+    {"id": "u11v11", "word": "far", "ipa": "/fɑː(r)/", "pos": "tính từ, trạng từ", "meaning": "xa", "example": "Is it far from here?", "example_vi": "Chỗ đó có xa đây không?"},
+    {"id": "u11v12", "word": "nearby", "ipa": "/ˌnɪəˈbaɪ/", "pos": "tính từ, trạng từ", "meaning": "gần đây", "example": "Is there an ATM nearby?", "example_vi": "Gần đây có cây ATM nào không?"},
+    {"id": "u11v13", "word": "map", "ipa": "/mæp/", "pos": "danh từ", "meaning": "bản đồ", "example": "Could you show me on the map?", "example_vi": "Anh/chị chỉ giúp tôi trên bản đồ được không?"},
+    {"id": "u11v14", "word": "underground", "ipa": "/ˈʌndəɡraʊnd/", "pos": "danh từ", "meaning": "tàu điện ngầm", "example": "It's quicker to take the underground.", "example_vi": "Đi tàu điện ngầm thì nhanh hơn."},
+    {"id": "u11v15", "word": "bus stop", "ipa": "/ˈbʌs stɒp/", "pos": "danh từ", "meaning": "trạm xe buýt", "example": "Where is the nearest bus stop?", "example_vi": "Trạm xe buýt gần nhất ở đâu?"},
+    {"id": "u11v16", "word": "taxi rank", "ipa": "/ˈtæksi ræŋk/", "pos": "danh từ", "meaning": "bến taxi", "example": "There's a taxi rank outside the station.", "example_vi": "Có bến taxi ngay bên ngoài nhà ga."},
+    {"id": "u11v17", "word": "ticket machine", "ipa": "/ˈtɪkɪt məˌʃiːn/", "pos": "danh từ", "meaning": "máy bán vé", "example": "You can buy a ticket from the ticket machine.", "example_vi": "Anh/chị có thể mua vé ở máy bán vé."},
+    {"id": "u11v18", "word": "platform", "ipa": "/ˈplætfɔːm/", "pos": "danh từ", "meaning": "sân ga", "example": "The train leaves from platform 3.", "example_vi": "Tàu khởi hành từ sân ga số 3."},
+    {"id": "u11v19", "word": "museum", "ipa": "/mjuˈziːəm/", "pos": "danh từ", "meaning": "bảo tàng", "example": "How do I get to the National Museum?", "example_vi": "Tôi đến Bảo tàng Quốc gia bằng cách nào?"},
+    {"id": "u11v20", "word": "landmark", "ipa": "/ˈlændmɑːk/", "pos": "danh từ", "meaning": "địa danh, công trình nổi bật", "example": "The tower is a famous landmark.", "example_vi": "Tòa tháp là một địa danh nổi tiếng."},
+    {"id": "u11v21", "word": "pedestrian", "ipa": "/pəˈdestriən/", "pos": "danh từ", "meaning": "người đi bộ", "example": "This street is for pedestrians only.", "example_vi": "Con phố này chỉ dành cho người đi bộ."},
+    {"id": "u11v22", "word": "bridge", "ipa": "/brɪdʒ/", "pos": "danh từ", "meaning": "cây cầu", "example": "Cross the bridge and turn right.", "example_vi": "Qua cầu rồi rẽ phải."},
+    {"id": "u11v23", "word": "walk", "ipa": "/wɔːk/", "pos": "danh từ, động từ", "meaning": "đi bộ; quãng đi bộ", "example": "It's a ten-minute walk.", "example_vi": "Đi bộ mất mười phút."},
+    {"id": "u11v24", "word": "entrance", "ipa": "/ˈentrəns/", "pos": "danh từ", "meaning": "lối vào", "example": "The main entrance is on King Street.", "example_vi": "Lối vào chính ở phố King."},
+    {"id": "u11v25", "word": "exit", "ipa": "/ˈeksɪt/", "pos": "danh từ", "meaning": "lối ra", "example": "Take exit B and turn left.", "example_vi": "Đi lối ra B rồi rẽ trái."},
+    {"id": "u11v26", "word": "lost", "ipa": "/lɒst/", "pos": "tính từ", "meaning": "bị lạc", "example": "Excuse me, I think I'm lost.", "example_vi": "Xin lỗi, hình như tôi bị lạc đường."},
+    {"id": "u11v27", "word": "square", "ipa": "/skweə(r)/", "pos": "danh từ", "meaning": "quảng trường", "example": "The restaurant is in the main square.", "example_vi": "Nhà hàng ở quảng trường chính."},
+    {"id": "u11v28", "word": "roundabout", "ipa": "/ˈraʊndəbaʊt/", "pos": "danh từ", "meaning": "vòng xuyến", "example": "Take the second exit at the roundabout.", "example_vi": "Đi lối ra thứ hai ở vòng xuyến."}
+  ],
+  "lessons": [
+    {
+      "id": "u11l1",
+      "title": "Hỏi và hiểu chỉ đường",
+      "minutes": 7,
+      "steps": [
+        {"type": "vocab", "words": ["u11v01", "u11v02", "u11v03", "u11v04", "u11v05", "u11v06", "u11v10", "u11v11", "u11v13", "u11v19", "u11v22", "u11v23", "u11v26", "u11v28"]},
+        {"type": "dialogue", "title": "Hỏi đường đến bảo tàng", "lines": [
+          {"speaker": "Mr. Vinh", "en": "Excuse me, I think I'm lost. How do I get to the National Museum?", "vi": "Xin lỗi, hình như tôi bị lạc. Tôi đến Bảo tàng Quốc gia bằng cách nào?"},
+          {"speaker": "Woman", "en": "Go straight on and turn left at the traffic lights.", "vi": "Anh đi thẳng rồi rẽ trái ở đèn giao thông."},
+          {"speaker": "Mr. Vinh", "en": "Turn left at the traffic lights. And then?", "vi": "Rẽ trái ở đèn giao thông. Rồi sao nữa ạ?"},
+          {"speaker": "Woman", "en": "Cross the bridge. The museum is on the corner.", "vi": "Qua cầu. Bảo tàng ở ngay góc đường."},
+          {"speaker": "Mr. Vinh", "en": "Is it far from here?", "vi": "Có xa đây không ạ?"},
+          {"speaker": "Woman", "en": "No, it's about a ten-minute walk.", "vi": "Không, đi bộ khoảng mười phút thôi."}
+        ]},
+        {"type": "grammar", "title": "Câu mệnh lệnh khi chỉ đường", "explain": "Khi chỉ đường, người ta dùng động từ nguyên mẫu ở đầu câu, không cần chủ ngữ: Go, Turn, Cross, Take. Đây không phải là bất lịch sự mà là cách nói bình thường. Mẹo: nhắc lại từng bước để kiểm tra mình đã hiểu đúng.", "examples": [
+          {"en": "Go straight on.", "vi": "Đi thẳng."},
+          {"en": "Take the second turning on the right.", "vi": "Rẽ vào ngã rẽ thứ hai bên phải."},
+          {"en": "Cross the road at the crossroads.", "vi": "Băng qua đường ở ngã tư."}
+        ]},
+        {"type": "choice", "question": "Bạn bị lạc và muốn hỏi đường lịch sự. Bạn nói:", "options": ["Excuse me, how do I get to the station?", "Where station?", "Tell me the station."], "answer": 0, "explain": "'Excuse me, how do I get to...?' là câu hỏi đường chuẩn và lịch sự."},
+        {"type": "fill", "sentence": "___ left at the crossroads.", "options": ["Turn", "Turning", "To turn"], "answer": 0, "explain": "Câu chỉ đường dùng động từ nguyên mẫu ở đầu câu."},
+        {"type": "order", "vi": "Có xa đây không?", "answer": "Is it far from here", "explain": "'Far from + nơi chốn' = xa nơi nào."},
+        {"type": "listen", "text": "Go straight on and turn right at the roundabout.", "options": ["Đi thẳng rồi rẽ phải ở vòng xuyến.", "Đi thẳng rồi rẽ trái ở ngã tư.", "Quay lại và rẽ phải."], "answer": 0, "explain": "'Roundabout' = vòng xuyến; 'turn right' = rẽ phải."},
+        {"type": "speak", "text": "Excuse me, how do I get to the National Museum?", "vi": "Xin lỗi, tôi đến Bảo tàng Quốc gia bằng cách nào?"}
+      ]
+    },
+    {
+      "id": "u11l2",
+      "title": "Phương tiện công cộng và vị trí",
+      "minutes": 7,
+      "steps": [
+        {"type": "vocab", "words": ["u11v07", "u11v08", "u11v09", "u11v12", "u11v14", "u11v15", "u11v16", "u11v17", "u11v18", "u11v20", "u11v21", "u11v24", "u11v25", "u11v27"]},
+        {"type": "dialogue", "title": "Tại ga tàu điện ngầm", "lines": [
+          {"speaker": "Mrs. Oanh", "en": "Excuse me, is there a station nearby?", "vi": "Xin lỗi, gần đây có ga tàu nào không?"},
+          {"speaker": "Man", "en": "Yes, the underground station is next to the bank, opposite the square.", "vi": "Có, ga tàu điện ngầm ở bên cạnh ngân hàng, đối diện quảng trường."},
+          {"speaker": "Mrs. Oanh", "en": "Where can I buy a ticket?", "vi": "Tôi mua vé ở đâu?"},
+          {"speaker": "Man", "en": "From the ticket machine near the entrance. Take the train from platform 2.", "vi": "Ở máy bán vé gần lối vào. Bà đi tàu ở sân ga số 2."},
+          {"speaker": "Mrs. Oanh", "en": "Which exit is best for the Opera House?", "vi": "Lối ra nào gần Nhà hát Lớn nhất?"},
+          {"speaker": "Man", "en": "Take exit C. It's a famous landmark, so you can't miss it.", "vi": "Đi lối ra C. Đó là địa danh nổi tiếng nên bà sẽ thấy ngay."}
+        ]},
+        {"type": "grammar", "title": "Giới từ chỉ vị trí", "explain": "'Next to' = bên cạnh, 'opposite' = đối diện, 'between A and B' = ở giữa A và B, 'on the corner' = ở góc đường, 'near' = gần. Chú ý: 'opposite' không cần thêm 'to' hay 'with' phía sau.", "examples": [
+          {"en": "The bank is next to the hotel.", "vi": "Ngân hàng ở cạnh khách sạn."},
+          {"en": "The café is opposite the museum.", "vi": "Quán cà phê đối diện bảo tàng."},
+          {"en": "The shop is between the bakery and the pharmacy.", "vi": "Cửa hàng nằm giữa tiệm bánh và hiệu thuốc."}
+        ]},
+        {"type": "fill", "sentence": "The pharmacy is ___ the post office.", "options": ["opposite", "opposite to with", "opposite of"], "answer": 0, "explain": "'Opposite' đứng thẳng trước danh từ, không thêm 'of' hay 'to'."},
+        {"type": "choice", "question": "\"The bank is between the cinema and the park\" nghĩa là:", "options": ["Ngân hàng nằm giữa rạp phim và công viên.", "Ngân hàng đối diện rạp phim.", "Ngân hàng ở sau công viên."], "answer": 0, "explain": "'Between A and B' = ở giữa A và B."},
+        {"type": "order", "vi": "Trạm xe buýt gần nhất ở đâu?", "answer": "Where is the nearest bus stop", "explain": "'The nearest' = gần nhất."},
+        {"type": "listen", "text": "Take the train from platform 2.", "options": ["Đi tàu ở sân ga số 2.", "Mua hai vé tàu.", "Đi lối ra số 2."], "answer": 0, "explain": "'Platform' = sân ga."},
+        {"type": "speak", "text": "Excuse me, is there a station nearby?", "vi": "Xin lỗi, gần đây có ga tàu nào không?"}
+      ]
+    }
+  ]
+}

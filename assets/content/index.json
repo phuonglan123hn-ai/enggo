@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "groups": [
+    {"id": "daily", "title": "Giao tiếp hằng ngày", "goal": "daily"},
+    {"id": "work", "title": "Công việc", "goal": "work"},
+    {"id": "travel", "title": "Du lịch", "goal": "travel"}
+  ],
+  "units": [
+    "units/u01_greetings.json",
+    "units/u02_phone.json",
+    "units/u03_dining_shopping.json",
+    "units/u04_health.json",
+    "units/u05_meetings.json",
+    "units/u06_emails.json",
+    "units/u07_reports.json",
+    "units/u08_partners.json",
+    "units/u09_airport.json",
+    "units/u10_hotel.json",
+    "units/u11_directions.json"
+  ],
+  "phrases": "phrases.json",
+  "placement": "placement.json"
+}

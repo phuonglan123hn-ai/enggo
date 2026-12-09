@@ -1,0 +1,92 @@
+{
+  "id": "u07",
+  "group": "work",
+  "title": "Trình bày số liệu và báo cáo",
+  "title_en": "Presenting Figures & Reports",
+  "level": "B1",
+  "description": "Mô tả xu hướng tăng giảm, so sánh số liệu, đọc biểu đồ và trình bày ngắn gọn.",
+  "icon": "chart",
+  "vocabulary": [
+    {"id": "u07v01", "word": "increase", "ipa": "/ɪnˈkriːs/", "pos": "động từ", "meaning": "tăng", "example": "Sales increased by ten percent this year.", "example_vi": "Doanh số năm nay tăng mười phần trăm."},
+    {"id": "u07v02", "word": "decrease", "ipa": "/dɪˈkriːs/", "pos": "động từ", "meaning": "giảm", "example": "Costs decreased slightly in March.", "example_vi": "Chi phí giảm nhẹ trong tháng Ba."},
+    {"id": "u07v03", "word": "rise", "ipa": "/raɪz/", "pos": "động từ, danh từ", "meaning": "tăng lên; sự tăng", "example": "Prices rose sharply last quarter.", "example_vi": "Giá tăng mạnh trong quý trước."},
+    {"id": "u07v04", "word": "fall", "ipa": "/fɔːl/", "pos": "động từ, danh từ", "meaning": "giảm xuống; sự sụt giảm", "example": "Online orders fell to 2,000 in July.", "example_vi": "Đơn hàng trực tuyến giảm xuống còn 2.000 trong tháng Bảy."},
+    {"id": "u07v05", "word": "remain stable", "ipa": "/rɪˈmeɪn ˈsteɪbl/", "pos": "cụm động từ", "meaning": "giữ ổn định", "example": "The number of customers remained stable.", "example_vi": "Số lượng khách hàng giữ ổn định."},
+    {"id": "u07v06", "word": "percent", "ipa": "/pəˈsent/", "pos": "danh từ", "meaning": "phần trăm", "example": "Eighty percent of our clients are in Asia.", "example_vi": "Tám mươi phần trăm khách hàng của chúng tôi ở châu Á."},
+    {"id": "u07v07", "word": "percentage", "ipa": "/pəˈsentɪdʒ/", "pos": "danh từ", "meaning": "tỷ lệ phần trăm", "example": "A small percentage of orders were returned.", "example_vi": "Một tỷ lệ nhỏ đơn hàng bị trả lại."},
+    {"id": "u07v08", "word": "revenue", "ipa": "/ˈrevənjuː/", "pos": "danh từ", "meaning": "doanh thu", "example": "Our revenue reached five million dollars.", "example_vi": "Doanh thu của chúng tôi đạt năm triệu đô la."},
+    {"id": "u07v09", "word": "profit", "ipa": "/ˈprɒfɪt/", "pos": "danh từ", "meaning": "lợi nhuận", "example": "Profit was lower than expected.", "example_vi": "Lợi nhuận thấp hơn dự kiến."},
+    {"id": "u07v10", "word": "cost", "ipa": "/kɒst/", "pos": "danh từ", "meaning": "chi phí", "example": "We need to reduce our operating costs.", "example_vi": "Chúng ta cần giảm chi phí vận hành."},
+    {"id": "u07v11", "word": "budget", "ipa": "/ˈbʌdʒɪt/", "pos": "danh từ", "meaning": "ngân sách", "example": "The project is within budget.", "example_vi": "Dự án nằm trong ngân sách."},
+    {"id": "u07v12", "word": "quarter", "ipa": "/ˈkwɔːtə(r)/", "pos": "danh từ", "meaning": "quý (ba tháng)", "example": "Sales were strong in the second quarter.", "example_vi": "Doanh số quý hai rất tốt."},
+    {"id": "u07v13", "word": "annual", "ipa": "/ˈænjuəl/", "pos": "tính từ", "meaning": "hằng năm", "example": "The annual report will be published in April.", "example_vi": "Báo cáo thường niên sẽ được công bố vào tháng Tư."},
+    {"id": "u07v14", "word": "figure", "ipa": "/ˈfɪɡə(r)/", "pos": "danh từ", "meaning": "con số, số liệu", "example": "Let's look at the sales figures.", "example_vi": "Chúng ta cùng xem số liệu bán hàng."},
+    {"id": "u07v15", "word": "chart", "ipa": "/tʃɑːt/", "pos": "danh từ", "meaning": "biểu đồ", "example": "This chart shows our market share.", "example_vi": "Biểu đồ này thể hiện thị phần của chúng ta."},
+    {"id": "u07v16", "word": "graph", "ipa": "/ɡrɑːf/", "pos": "danh từ", "meaning": "đồ thị", "example": "As you can see from the graph, sales went up.", "example_vi": "Như quý vị thấy trên đồ thị, doanh số đã tăng."},
+    {"id": "u07v17", "word": "trend", "ipa": "/trend/", "pos": "danh từ", "meaning": "xu hướng", "example": "There is a clear upward trend.", "example_vi": "Có một xu hướng tăng rõ rệt."},
+    {"id": "u07v18", "word": "significant", "ipa": "/sɪɡˈnɪfɪkənt/", "pos": "tính từ", "meaning": "đáng kể", "example": "There was a significant drop in sales.", "example_vi": "Doanh số đã giảm đáng kể."},
+    {"id": "u07v19", "word": "slightly", "ipa": "/ˈslaɪtli/", "pos": "trạng từ", "meaning": "nhẹ, một chút", "example": "Profit rose slightly in May.", "example_vi": "Lợi nhuận tăng nhẹ trong tháng Năm."},
+    {"id": "u07v20", "word": "sharply", "ipa": "/ˈʃɑːpli/", "pos": "trạng từ", "meaning": "mạnh, đột ngột", "example": "The price of oil fell sharply.", "example_vi": "Giá dầu giảm mạnh."},
+    {"id": "u07v21", "word": "compared with", "ipa": "/kəmˈpeəd wɪð/", "pos": "cụm giới từ", "meaning": "so với", "example": "Compared with last year, costs are lower.", "example_vi": "So với năm ngoái, chi phí thấp hơn."},
+    {"id": "u07v22", "word": "forecast", "ipa": "/ˈfɔːkɑːst/", "pos": "danh từ", "meaning": "dự báo", "example": "Our forecast for next year is positive.", "example_vi": "Dự báo của chúng tôi cho năm tới là khả quan."},
+    {"id": "u07v23", "word": "target", "ipa": "/ˈtɑːɡɪt/", "pos": "danh từ", "meaning": "chỉ tiêu, mục tiêu", "example": "We met our sales target in June.", "example_vi": "Chúng tôi đã đạt chỉ tiêu doanh số tháng Sáu."},
+    {"id": "u07v24", "word": "approximately", "ipa": "/əˈprɒksɪmətli/", "pos": "trạng từ", "meaning": "khoảng, xấp xỉ", "example": "Approximately 300 people visited our stand.", "example_vi": "Khoảng 300 người đã ghé gian hàng của chúng tôi."},
+    {"id": "u07v25", "word": "million", "ipa": "/ˈmɪljən/", "pos": "số từ", "meaning": "triệu", "example": "The company has 1.5 million customers.", "example_vi": "Công ty có 1,5 triệu khách hàng."},
+    {"id": "u07v26", "word": "billion", "ipa": "/ˈbɪljən/", "pos": "số từ", "meaning": "tỷ", "example": "The project cost two billion dong.", "example_vi": "Dự án tốn hai tỷ đồng."},
+    {"id": "u07v27", "word": "peak", "ipa": "/piːk/", "pos": "danh từ, động từ", "meaning": "đỉnh; đạt đỉnh", "example": "Sales peaked in December.", "example_vi": "Doanh số đạt đỉnh vào tháng Mười Hai."},
+    {"id": "u07v28", "word": "overview", "ipa": "/ˈəʊvəvjuː/", "pos": "danh từ", "meaning": "tổng quan", "example": "Let me give you a brief overview.", "example_vi": "Để tôi trình bày tổng quan ngắn gọn."}
+  ],
+  "lessons": [
+    {
+      "id": "u07l1",
+      "title": "Mô tả xu hướng tăng giảm",
+      "minutes": 9,
+      "steps": [
+        {"type": "vocab", "words": ["u07v01", "u07v02", "u07v03", "u07v04", "u07v05", "u07v06", "u07v07", "u07v12", "u07v14", "u07v17", "u07v18", "u07v19", "u07v20", "u07v27"]},
+        {"type": "dialogue", "title": "Báo cáo doanh số quý", "lines": [
+          {"speaker": "Ms. Thu", "en": "Let's look at the sales figures for the third quarter.", "vi": "Chúng ta cùng xem số liệu bán hàng quý ba."},
+          {"speaker": "Ms. Thu", "en": "In July, sales increased slightly to 1.2 million dollars.", "vi": "Tháng Bảy, doanh số tăng nhẹ lên 1,2 triệu đô la."},
+          {"speaker": "Ms. Thu", "en": "In August, they rose sharply and peaked at 1.8 million.", "vi": "Tháng Tám, doanh số tăng mạnh và đạt đỉnh 1,8 triệu."},
+          {"speaker": "Ms. Thu", "en": "However, in September they fell by fifteen percent.", "vi": "Tuy nhiên, tháng Chín doanh số giảm mười lăm phần trăm."},
+          {"speaker": "Mr. Kim", "en": "What caused the fall in September?", "vi": "Nguyên nhân nào khiến doanh số tháng Chín giảm?"},
+          {"speaker": "Ms. Thu", "en": "Mainly the rainy season. Overall, the trend is still positive.", "vi": "Chủ yếu do mùa mưa. Nhìn chung, xu hướng vẫn tích cực."}
+        ]},
+        {"type": "grammar", "title": "Động từ + trạng từ mô tả mức độ", "explain": "Kết hợp động từ chỉ xu hướng (increase, rise, decrease, fall) với trạng từ chỉ mức độ: slightly (nhẹ), steadily (đều đặn), significantly (đáng kể), sharply (mạnh). Khi nói về quá khứ, dùng dạng quá khứ: rise → rose, fall → fell, increase → increased.", "examples": [
+          {"en": "Sales rose steadily throughout the year.", "vi": "Doanh số tăng đều suốt cả năm."},
+          {"en": "Costs fell significantly in April.", "vi": "Chi phí giảm đáng kể trong tháng Tư."}
+        ]},
+        {"type": "fill", "sentence": "Last month, prices ___ sharply.", "options": ["rose", "rise", "rised"], "answer": 0, "explain": "'Rise' là động từ bất quy tắc: rise → rose → risen."},
+        {"type": "choice", "question": "\"Sales increased slightly\" nghĩa là:", "options": ["Doanh số tăng nhẹ.", "Doanh số tăng mạnh.", "Doanh số giảm nhẹ."], "answer": 0, "explain": "'Slightly' = nhẹ, một chút."},
+        {"type": "order", "vi": "Doanh số đạt đỉnh vào tháng Mười Hai.", "answer": "Sales peaked in December", "explain": "'Peak' dùng như động từ: đạt mức cao nhất."},
+        {"type": "listen", "text": "In September, sales fell by fifteen percent.", "options": ["Tháng Chín, doanh số giảm 15%.", "Tháng Chín, doanh số tăng 15%.", "Tháng Chín, doanh số giảm 50%."], "answer": 0, "explain": "Chú ý phân biệt 'fifteen' (15) và 'fifty' (50): fifteen nhấn âm cuối /ˌfɪfˈtiːn/."},
+        {"type": "speak", "text": "Sales rose sharply and peaked in August.", "vi": "Doanh số tăng mạnh và đạt đỉnh vào tháng Tám."}
+      ]
+    },
+    {
+      "id": "u07l2",
+      "title": "So sánh và đọc số liệu",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u07v08", "u07v09", "u07v10", "u07v11", "u07v13", "u07v15", "u07v16", "u07v21", "u07v22", "u07v23", "u07v24", "u07v25", "u07v26", "u07v28"]},
+        {"type": "dialogue", "title": "Trình bày báo cáo năm", "lines": [
+          {"speaker": "Mr. Long", "en": "Good afternoon. Let me give you a brief overview of our annual results.", "vi": "Chào buổi chiều. Tôi xin trình bày tổng quan ngắn về kết quả cả năm."},
+          {"speaker": "Mr. Long", "en": "As you can see from this chart, revenue rose from 40 to 46 billion dong.", "vi": "Như quý vị thấy trên biểu đồ, doanh thu tăng từ 40 lên 46 tỷ đồng."},
+          {"speaker": "Mr. Long", "en": "Compared with last year, our costs are approximately five percent lower.", "vi": "So với năm ngoái, chi phí của chúng ta thấp hơn khoảng năm phần trăm."},
+          {"speaker": "Mr. Long", "en": "As a result, we met our profit target.", "vi": "Nhờ đó, chúng ta đã đạt chỉ tiêu lợi nhuận."},
+          {"speaker": "Mr. Long", "en": "Our forecast for next year is growth of around eight percent.", "vi": "Dự báo năm tới tăng trưởng khoảng tám phần trăm."}
+        ]},
+        {"type": "grammar", "title": "Giới từ với số liệu: from, to, by, at", "explain": "'From A to B' = từ A lên/xuống B. 'By + mức chênh lệch' = tăng/giảm bao nhiêu. 'At + con số' = ở mức. Ví dụ: tăng từ 40 lên 46 tỷ là tăng 'by 6 billion'. Lưu ý: số thập phân trong tiếng Anh dùng dấu chấm (1.5), đọc là 'one point five'.", "examples": [
+          {"en": "Revenue rose from 40 to 46 billion.", "vi": "Doanh thu tăng từ 40 lên 46 tỷ."},
+          {"en": "Revenue rose by 6 billion.", "vi": "Doanh thu tăng thêm 6 tỷ."},
+          {"en": "Sales peaked at 1.8 million.", "vi": "Doanh số đạt đỉnh ở mức 1,8 triệu."}
+        ]},
+        {"type": "fill", "sentence": "Costs decreased ___ 15% to 10%.", "options": ["from", "by", "at"], "answer": 0, "explain": "'From A to B' mô tả thay đổi từ mức này sang mức khác: chi phí giảm từ 15% xuống 10%."},
+        {"type": "fill", "sentence": "Revenue rose ___ 6 billion dong.", "options": ["by", "at", "from"], "answer": 0, "explain": "'By + con số' cho biết mức chênh lệch: tăng thêm 6 tỷ đồng."},
+        {"type": "choice", "question": "Đọc số \"2.5 million\" thế nào?", "options": ["two point five million", "two comma five million", "two and five millions"], "answer": 0, "explain": "Dấu chấm thập phân đọc là 'point'. 'Million' sau con số không thêm -s."},
+        {"type": "order", "vi": "So với năm ngoái, chi phí thấp hơn.", "answer": "Compared with last year costs are lower", "explain": "'Compared with + mốc so sánh' thường đứng đầu câu."},
+        {"type": "listen", "text": "We met our profit target.", "options": ["Chúng ta đã đạt chỉ tiêu lợi nhuận.", "Chúng ta đã gặp đối tác về lợi nhuận.", "Chúng ta chưa đạt chỉ tiêu."], "answer": 0, "explain": "'Meet a target' = đạt chỉ tiêu (không phải 'gặp')."},
+        {"type": "speak", "text": "Let me give you a brief overview of our results.", "vi": "Để tôi trình bày tổng quan ngắn gọn về kết quả."}
+      ]
+    }
+  ]
+}

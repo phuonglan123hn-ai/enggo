@@ -1,0 +1,91 @@
+{
+  "id": "u03",
+  "group": "daily",
+  "title": "Nhà hàng và mua sắm",
+  "title_en": "Restaurants & Shopping",
+  "level": "A1",
+  "description": "Đặt bàn, gọi món, thanh toán, hỏi giá, đổi trả hàng.",
+  "icon": "restaurant",
+  "vocabulary": [
+    {"id": "u03v01", "word": "reservation", "ipa": "/ˌrezəˈveɪʃn/", "pos": "danh từ", "meaning": "sự đặt trước (bàn, phòng)", "example": "I have a reservation for four at seven o'clock.", "example_vi": "Tôi đã đặt bàn cho bốn người lúc bảy giờ."},
+    {"id": "u03v02", "word": "menu", "ipa": "/ˈmenjuː/", "pos": "danh từ", "meaning": "thực đơn", "example": "Could we see the menu, please?", "example_vi": "Cho chúng tôi xem thực đơn được không?"},
+    {"id": "u03v03", "word": "order", "ipa": "/ˈɔːdə(r)/", "pos": "động từ", "meaning": "gọi món, đặt hàng", "example": "Are you ready to order?", "example_vi": "Quý khách đã sẵn sàng gọi món chưa?"},
+    {"id": "u03v04", "word": "starter", "ipa": "/ˈstɑːtə(r)/", "pos": "danh từ", "meaning": "món khai vị", "example": "I'll have the soup as a starter.", "example_vi": "Tôi gọi món súp làm khai vị."},
+    {"id": "u03v05", "word": "main course", "ipa": "/ˌmeɪn ˈkɔːs/", "pos": "danh từ", "meaning": "món chính", "example": "For the main course, I'd like the grilled fish.", "example_vi": "Món chính, tôi muốn gọi cá nướng."},
+    {"id": "u03v06", "word": "dessert", "ipa": "/dɪˈzɜːt/", "pos": "danh từ", "meaning": "món tráng miệng", "example": "We don't have room for dessert, thank you.", "example_vi": "Chúng tôi no rồi, không dùng tráng miệng, cảm ơn."},
+    {"id": "u03v07", "word": "vegetarian", "ipa": "/ˌvedʒəˈteəriən/", "pos": "tính từ", "meaning": "ăn chay, món chay", "example": "Do you have any vegetarian dishes?", "example_vi": "Nhà hàng có món chay nào không?"},
+    {"id": "u03v08", "word": "allergic", "ipa": "/əˈlɜːdʒɪk/", "pos": "tính từ", "meaning": "bị dị ứng", "example": "I'm allergic to peanuts.", "example_vi": "Tôi bị dị ứng đậu phộng."},
+    {"id": "u03v09", "word": "spicy", "ipa": "/ˈspaɪsi/", "pos": "tính từ", "meaning": "cay", "example": "Is this dish very spicy?", "example_vi": "Món này có cay lắm không?"},
+    {"id": "u03v10", "word": "bill", "ipa": "/bɪl/", "pos": "danh từ", "meaning": "hóa đơn (thanh toán)", "example": "Could we have the bill, please?", "example_vi": "Cho chúng tôi xin hóa đơn."},
+    {"id": "u03v11", "word": "tip", "ipa": "/tɪp/", "pos": "danh từ", "meaning": "tiền boa", "example": "Is the tip included in the bill?", "example_vi": "Tiền boa đã tính trong hóa đơn chưa?"},
+    {"id": "u03v12", "word": "receipt", "ipa": "/rɪˈsiːt/", "pos": "danh từ", "meaning": "biên lai", "example": "Can I have a receipt for my company?", "example_vi": "Cho tôi xin biên lai để nộp cho công ty."},
+    {"id": "u03v13", "word": "recommend", "ipa": "/ˌrekəˈmend/", "pos": "động từ", "meaning": "gợi ý, giới thiệu", "example": "What do you recommend?", "example_vi": "Anh/chị gợi ý món gì?"},
+    {"id": "u03v14", "word": "portion", "ipa": "/ˈpɔːʃn/", "pos": "danh từ", "meaning": "suất, khẩu phần", "example": "The portions here are quite large.", "example_vi": "Suất ăn ở đây khá nhiều."},
+    {"id": "u03v15", "word": "takeaway", "ipa": "/ˈteɪkəweɪ/", "pos": "danh từ", "meaning": "đồ ăn mang về", "example": "Can I get this as a takeaway?", "example_vi": "Tôi lấy món này mang về được không?"},
+    {"id": "u03v16", "word": "price", "ipa": "/praɪs/", "pos": "danh từ", "meaning": "giá", "example": "The price includes tax.", "example_vi": "Giá đã bao gồm thuế."},
+    {"id": "u03v17", "word": "discount", "ipa": "/ˈdɪskaʊnt/", "pos": "danh từ", "meaning": "giảm giá", "example": "Is there a discount if I buy two?", "example_vi": "Mua hai cái có được giảm giá không?"},
+    {"id": "u03v18", "word": "size", "ipa": "/saɪz/", "pos": "danh từ", "meaning": "cỡ, kích cỡ", "example": "Do you have this shirt in a larger size?", "example_vi": "Áo này có cỡ lớn hơn không?"},
+    {"id": "u03v19", "word": "try on", "ipa": "/traɪ ˈɒn/", "pos": "cụm động từ", "meaning": "mặc thử", "example": "Can I try on this jacket?", "example_vi": "Tôi mặc thử áo khoác này được không?"},
+    {"id": "u03v20", "word": "fitting room", "ipa": "/ˈfɪtɪŋ ruːm/", "pos": "danh từ", "meaning": "phòng thử đồ", "example": "The fitting rooms are at the back.", "example_vi": "Phòng thử đồ ở phía sau."},
+    {"id": "u03v21", "word": "cash", "ipa": "/kæʃ/", "pos": "danh từ", "meaning": "tiền mặt", "example": "Do you accept cash?", "example_vi": "Cửa hàng có nhận tiền mặt không?"},
+    {"id": "u03v22", "word": "credit card", "ipa": "/ˈkredɪt kɑːd/", "pos": "danh từ", "meaning": "thẻ tín dụng", "example": "Can I pay by credit card?", "example_vi": "Tôi trả bằng thẻ tín dụng được không?"},
+    {"id": "u03v23", "word": "refund", "ipa": "/ˈriːfʌnd/", "pos": "danh từ", "meaning": "sự hoàn tiền", "example": "I'd like a refund, please.", "example_vi": "Tôi muốn được hoàn tiền."},
+    {"id": "u03v24", "word": "exchange", "ipa": "/ɪksˈtʃeɪndʒ/", "pos": "động từ", "meaning": "đổi (hàng)", "example": "Can I exchange these shoes for a smaller pair?", "example_vi": "Tôi đổi đôi giày này lấy đôi nhỏ hơn được không?"},
+    {"id": "u03v25", "word": "expensive", "ipa": "/ɪkˈspensɪv/", "pos": "tính từ", "meaning": "đắt", "example": "It's a bit too expensive for me.", "example_vi": "Cái này hơi đắt so với tôi."},
+    {"id": "u03v26", "word": "affordable", "ipa": "/əˈfɔːdəbl/", "pos": "tính từ", "meaning": "giá phải chăng", "example": "This restaurant is good and affordable.", "example_vi": "Nhà hàng này ngon mà giá phải chăng."},
+    {"id": "u03v27", "word": "cashier", "ipa": "/kæˈʃɪə(r)/", "pos": "danh từ", "meaning": "thu ngân", "example": "Please pay at the cashier.", "example_vi": "Vui lòng thanh toán ở quầy thu ngân."},
+    {"id": "u03v28", "word": "queue", "ipa": "/kjuː/", "pos": "danh từ, động từ", "meaning": "hàng (người) chờ; xếp hàng", "example": "Excuse me, is this the queue for the cashier?", "example_vi": "Xin lỗi, đây có phải hàng chờ thanh toán không?"}
+  ],
+  "lessons": [
+    {
+      "id": "u03l1",
+      "title": "Gọi món tại nhà hàng",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u03v01", "u03v02", "u03v03", "u03v04", "u03v05", "u03v06", "u03v07", "u03v08", "u03v09", "u03v10", "u03v11", "u03v12", "u03v13", "u03v14"]},
+        {"type": "dialogue", "title": "Bữa tối với khách", "lines": [
+          {"speaker": "Waiter", "en": "Good evening. Do you have a reservation?", "vi": "Chào buổi tối. Quý khách đã đặt bàn chưa ạ?"},
+          {"speaker": "Mrs. Mai", "en": "Yes, a table for three under the name Mai.", "vi": "Rồi, bàn ba người tên Mai."},
+          {"speaker": "Waiter", "en": "Here is the menu. Are you ready to order?", "vi": "Thực đơn đây ạ. Quý khách gọi món luôn chứ?"},
+          {"speaker": "Mrs. Mai", "en": "What do you recommend? Nothing too spicy, please.", "vi": "Anh gợi ý món gì? Đừng cay quá nhé."},
+          {"speaker": "Waiter", "en": "The grilled salmon is very popular.", "vi": "Món cá hồi nướng được nhiều khách chọn lắm ạ."},
+          {"speaker": "Mrs. Mai", "en": "I'd like the salmon, please. And my friend is allergic to seafood.", "vi": "Cho tôi cá hồi. Còn bạn tôi bị dị ứng hải sản."}
+        ]},
+        {"type": "grammar", "title": "Gọi món với I'd like / I'll have", "explain": "'I'd like...' (= I would like) là cách gọi món hoặc yêu cầu lịch sự. 'I'll have...' cũng rất tự nhiên khi gọi món. Tránh nói 'I want...' vì nghe hơi cộc.", "examples": [
+          {"en": "I'd like a glass of water, please.", "vi": "Cho tôi một ly nước."},
+          {"en": "I'll have the chicken salad.", "vi": "Tôi gọi món salad gà."}
+        ]},
+        {"type": "choice", "question": "Cách gọi món nào lịch sự nhất?", "options": ["I'd like the beef soup, please.", "Give me beef soup.", "I want beef soup now."], "answer": 0, "explain": "'I'd like... please' vừa lịch sự vừa tự nhiên."},
+        {"type": "fill", "sentence": "Could we have the ___, please? We'd like to pay.", "options": ["bill", "menu", "starter"], "answer": 0, "explain": "Muốn thanh toán thì xin 'the bill' (hóa đơn)."},
+        {"type": "order", "vi": "Tôi bị dị ứng đậu phộng.", "answer": "I am allergic to peanuts", "explain": "Cấu trúc: be allergic to + thứ gây dị ứng."},
+        {"type": "listen", "text": "Are you ready to order?", "options": ["Quý khách sẵn sàng gọi món chưa?", "Quý khách đã đặt bàn chưa?", "Quý khách muốn thanh toán chưa?"], "answer": 0, "explain": "'Ready to order' = sẵn sàng gọi món."},
+        {"type": "speak", "text": "What do you recommend?", "vi": "Anh/chị gợi ý món gì?"}
+      ]
+    },
+    {
+      "id": "u03l2",
+      "title": "Mua sắm và thanh toán",
+      "minutes": 7,
+      "steps": [
+        {"type": "vocab", "words": ["u03v15", "u03v16", "u03v17", "u03v18", "u03v19", "u03v20", "u03v21", "u03v22", "u03v23", "u03v24", "u03v25", "u03v26", "u03v27", "u03v28"]},
+        {"type": "dialogue", "title": "Mua áo khoác", "lines": [
+          {"speaker": "Mr. Quang", "en": "Excuse me, how much is this jacket?", "vi": "Xin lỗi, áo khoác này giá bao nhiêu?"},
+          {"speaker": "Assistant", "en": "It's eighty dollars, but there's a twenty percent discount today.", "vi": "Tám mươi đô, nhưng hôm nay được giảm hai mươi phần trăm."},
+          {"speaker": "Mr. Quang", "en": "Can I try it on? Do you have it in a larger size?", "vi": "Tôi mặc thử được không? Có cỡ lớn hơn không?"},
+          {"speaker": "Assistant", "en": "Sure. Here's a large. The fitting room is over there.", "vi": "Dạ có. Đây là cỡ L. Phòng thử đồ ở đằng kia."},
+          {"speaker": "Mr. Quang", "en": "It fits well. Can I pay by credit card?", "vi": "Vừa lắm. Tôi trả bằng thẻ tín dụng được không?"},
+          {"speaker": "Assistant", "en": "Of course. Please keep your receipt in case you want to exchange it.", "vi": "Dạ được. Anh giữ biên lai phòng khi muốn đổi hàng nhé."}
+        ]},
+        {"type": "grammar", "title": "Hỏi giá: How much is / How much are", "explain": "Dùng 'How much is this/that...?' cho một món đồ, 'How much are these/those...?' cho nhiều món (hoặc đồ đi theo đôi như giày, quần).", "examples": [
+          {"en": "How much is this bag?", "vi": "Cái túi này giá bao nhiêu?"},
+          {"en": "How much are these shoes?", "vi": "Đôi giày này giá bao nhiêu?"}
+        ]},
+        {"type": "fill", "sentence": "How much ___ these trousers?", "options": ["is", "are", "am"], "answer": 1, "explain": "'Trousers' (quần dài) luôn ở dạng số nhiều, nên dùng 'are'."},
+        {"type": "choice", "question": "Bạn muốn đổi sang cỡ nhỏ hơn. Bạn nói:", "options": ["Can I exchange this for a smaller size?", "I refund this small.", "This is size no."], "answer": 0, "explain": "'Exchange A for B' = đổi A lấy B."},
+        {"type": "order", "vi": "Tôi mặc thử cái áo khoác này được không?", "answer": "Can I try on this jacket", "explain": "'Try on' = mặc thử. Cũng có thể nói 'Can I try this jacket on?'"},
+        {"type": "listen", "text": "There's a twenty percent discount today.", "options": ["Hôm nay giảm giá hai mươi phần trăm.", "Hôm nay tăng giá hai mươi phần trăm.", "Hôm nay cửa hàng đóng cửa."], "answer": 0, "explain": "'Discount' = giảm giá."},
+        {"type": "speak", "text": "Excuse me, how much is this jacket?", "vi": "Xin lỗi, áo khoác này giá bao nhiêu?"}
+      ]
+    }
+  ]
+}

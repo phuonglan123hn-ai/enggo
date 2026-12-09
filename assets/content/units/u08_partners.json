@@ -1,0 +1,92 @@
+{
+  "id": "u08",
+  "group": "work",
+  "title": "Gặp gỡ đối tác",
+  "title_en": "Meeting Business Partners",
+  "level": "B1",
+  "description": "Đón tiếp đối tác, trò chuyện xã giao, giới thiệu công ty và bàn về hợp tác.",
+  "icon": "partners",
+  "vocabulary": [
+    {"id": "u08v01", "word": "partner", "ipa": "/ˈpɑːtnə(r)/", "pos": "danh từ", "meaning": "đối tác", "example": "They have been our partner for ten years.", "example_vi": "Họ là đối tác của chúng tôi đã mười năm."},
+    {"id": "u08v02", "word": "client", "ipa": "/ˈklaɪənt/", "pos": "danh từ", "meaning": "khách hàng (doanh nghiệp, dịch vụ)", "example": "We are meeting an important client today.", "example_vi": "Hôm nay chúng tôi gặp một khách hàng quan trọng."},
+    {"id": "u08v03", "word": "negotiate", "ipa": "/nɪˈɡəʊʃieɪt/", "pos": "động từ", "meaning": "đàm phán", "example": "We need to negotiate the price.", "example_vi": "Chúng ta cần đàm phán về giá."},
+    {"id": "u08v04", "word": "contract", "ipa": "/ˈkɒntrækt/", "pos": "danh từ", "meaning": "hợp đồng", "example": "The contract will be ready next week.", "example_vi": "Hợp đồng sẽ sẵn sàng vào tuần tới."},
+    {"id": "u08v05", "word": "deal", "ipa": "/diːl/", "pos": "danh từ", "meaning": "thỏa thuận, thương vụ", "example": "I think we have a deal.", "example_vi": "Tôi nghĩ chúng ta đã đạt thỏa thuận."},
+    {"id": "u08v06", "word": "terms", "ipa": "/tɜːmz/", "pos": "danh từ (số nhiều)", "meaning": "điều khoản", "example": "Let's discuss the terms of the agreement.", "example_vi": "Chúng ta cùng bàn các điều khoản của thỏa thuận."},
+    {"id": "u08v07", "word": "cooperation", "ipa": "/kəʊˌɒpəˈreɪʃn/", "pos": "danh từ", "meaning": "sự hợp tác", "example": "Thank you for your cooperation.", "example_vi": "Cảm ơn sự hợp tác của quý vị."},
+    {"id": "u08v08", "word": "long-term", "ipa": "/ˌlɒŋ ˈtɜːm/", "pos": "tính từ", "meaning": "lâu dài", "example": "We hope to build a long-term relationship.", "example_vi": "Chúng tôi mong xây dựng mối quan hệ lâu dài."},
+    {"id": "u08v09", "word": "welcome", "ipa": "/ˈwelkəm/", "pos": "động từ", "meaning": "chào đón", "example": "Welcome to Vietnam. We're glad you could come.", "example_vi": "Chào mừng đến Việt Nam. Chúng tôi rất vui vì anh/chị đã đến."},
+    {"id": "u08v10", "word": "visit", "ipa": "/ˈvɪzɪt/", "pos": "danh từ, động từ", "meaning": "chuyến thăm; đến thăm", "example": "Is this your first visit to Hanoi?", "example_vi": "Đây có phải lần đầu anh/chị đến Hà Nội không?"},
+    {"id": "u08v11", "word": "host", "ipa": "/həʊst/", "pos": "động từ", "meaning": "tiếp đón, đăng cai", "example": "We will host a dinner for our guests.", "example_vi": "Chúng tôi sẽ tổ chức bữa tối đón khách."},
+    {"id": "u08v12", "word": "represent", "ipa": "/ˌreprɪˈzent/", "pos": "động từ", "meaning": "đại diện", "example": "I represent the export department.", "example_vi": "Tôi đại diện cho phòng xuất khẩu."},
+    {"id": "u08v13", "word": "supplier", "ipa": "/səˈplaɪə(r)/", "pos": "danh từ", "meaning": "nhà cung cấp", "example": "We are looking for a reliable supplier.", "example_vi": "Chúng tôi đang tìm một nhà cung cấp đáng tin cậy."},
+    {"id": "u08v14", "word": "product", "ipa": "/ˈprɒdʌkt/", "pos": "danh từ", "meaning": "sản phẩm", "example": "Our main product is coffee.", "example_vi": "Sản phẩm chính của chúng tôi là cà phê."},
+    {"id": "u08v15", "word": "service", "ipa": "/ˈsɜːvɪs/", "pos": "danh từ", "meaning": "dịch vụ", "example": "We provide logistics services.", "example_vi": "Chúng tôi cung cấp dịch vụ hậu cần."},
+    {"id": "u08v16", "word": "benefit", "ipa": "/ˈbenɪfɪt/", "pos": "danh từ", "meaning": "lợi ích", "example": "This plan has clear benefits for both sides.", "example_vi": "Kế hoạch này có lợi ích rõ ràng cho cả hai bên."},
+    {"id": "u08v17", "word": "opportunity", "ipa": "/ˌɒpəˈtjuːnəti/", "pos": "danh từ", "meaning": "cơ hội", "example": "Thank you for this opportunity.", "example_vi": "Cảm ơn quý vị đã cho chúng tôi cơ hội này."},
+    {"id": "u08v18", "word": "mutual", "ipa": "/ˈmjuːtʃuəl/", "pos": "tính từ", "meaning": "chung, hai bên cùng", "example": "This is for our mutual benefit.", "example_vi": "Điều này vì lợi ích chung của hai bên."},
+    {"id": "u08v19", "word": "trust", "ipa": "/trʌst/", "pos": "danh từ", "meaning": "sự tin tưởng", "example": "Trust is important in business.", "example_vi": "Sự tin tưởng rất quan trọng trong kinh doanh."},
+    {"id": "u08v20", "word": "delivery", "ipa": "/dɪˈlɪvəri/", "pos": "danh từ", "meaning": "việc giao hàng", "example": "Delivery takes about two weeks.", "example_vi": "Việc giao hàng mất khoảng hai tuần."},
+    {"id": "u08v21", "word": "payment terms", "ipa": "/ˈpeɪmənt tɜːmz/", "pos": "danh từ", "meaning": "điều khoản thanh toán", "example": "Our payment terms are thirty days.", "example_vi": "Điều khoản thanh toán của chúng tôi là ba mươi ngày."},
+    {"id": "u08v22", "word": "sign", "ipa": "/saɪn/", "pos": "động từ", "meaning": "ký", "example": "We are ready to sign the contract.", "example_vi": "Chúng tôi sẵn sàng ký hợp đồng."},
+    {"id": "u08v23", "word": "small talk", "ipa": "/ˈsmɔːl tɔːk/", "pos": "danh từ", "meaning": "trò chuyện xã giao", "example": "Small talk helps people relax before a meeting.", "example_vi": "Trò chuyện xã giao giúp mọi người thoải mái trước cuộc họp."},
+    {"id": "u08v24", "word": "impressive", "ipa": "/ɪmˈpresɪv/", "pos": "tính từ", "meaning": "ấn tượng", "example": "Your factory is very impressive.", "example_vi": "Nhà máy của anh/chị rất ấn tượng."},
+    {"id": "u08v25", "word": "expand", "ipa": "/ɪkˈspænd/", "pos": "động từ", "meaning": "mở rộng", "example": "We plan to expand into Japan.", "example_vi": "Chúng tôi dự định mở rộng sang Nhật Bản."},
+    {"id": "u08v26", "word": "market", "ipa": "/ˈmɑːkɪt/", "pos": "danh từ", "meaning": "thị trường", "example": "The European market is very competitive.", "example_vi": "Thị trường châu Âu rất cạnh tranh."},
+    {"id": "u08v27", "word": "competitive", "ipa": "/kəmˈpetətɪv/", "pos": "tính từ", "meaning": "cạnh tranh", "example": "We offer competitive prices.", "example_vi": "Chúng tôi đưa ra mức giá cạnh tranh."},
+    {"id": "u08v28", "word": "relationship", "ipa": "/rɪˈleɪʃnʃɪp/", "pos": "danh từ", "meaning": "mối quan hệ", "example": "We value our relationship with you.", "example_vi": "Chúng tôi trân trọng mối quan hệ với quý vị."}
+  ],
+  "lessons": [
+    {
+      "id": "u08l1",
+      "title": "Đón tiếp và trò chuyện xã giao",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u08v01", "u08v02", "u08v09", "u08v10", "u08v11", "u08v12", "u08v14", "u08v15", "u08v19", "u08v23", "u08v24", "u08v25", "u08v26", "u08v28"]},
+        {"type": "dialogue", "title": "Đón đối tác tại văn phòng", "lines": [
+          {"speaker": "Mr. Son", "en": "Welcome to our office, Mr. Tanaka. How was your flight?", "vi": "Chào mừng ông đến văn phòng chúng tôi, ông Tanaka. Chuyến bay của ông thế nào?"},
+          {"speaker": "Mr. Tanaka", "en": "It was fine, thank you. A little long, but comfortable.", "vi": "Ổn, cảm ơn anh. Hơi dài nhưng thoải mái."},
+          {"speaker": "Mr. Son", "en": "Is this your first visit to Vietnam?", "vi": "Đây có phải lần đầu ông đến Việt Nam không?"},
+          {"speaker": "Mr. Tanaka", "en": "No, it's my third. I really enjoy the food here.", "vi": "Không, đây là lần thứ ba. Tôi rất thích đồ ăn ở đây."},
+          {"speaker": "Mr. Son", "en": "I'm glad to hear that. Let me show you around before the meeting.", "vi": "Rất vui khi nghe vậy. Để tôi đưa ông đi tham quan trước cuộc họp."},
+          {"speaker": "Mr. Tanaka", "en": "Thank you. Your new office is very impressive.", "vi": "Cảm ơn anh. Văn phòng mới của các anh rất ấn tượng."}
+        ]},
+        {"type": "grammar", "title": "Câu hỏi xã giao thường gặp", "explain": "Trước khi vào việc, người nước ngoài thường trò chuyện vài phút. Câu hỏi an toàn: chuyến đi (How was your flight?), lần đến thăm (Is this your first visit?), thời tiết, đồ ăn. Tránh hỏi tuổi, thu nhập, tôn giáo hay tình trạng hôn nhân khi mới gặp.", "examples": [
+          {"en": "How was your trip?", "vi": "Chuyến đi của anh/chị thế nào?"},
+          {"en": "Are you enjoying your stay?", "vi": "Anh/chị ở đây có thoải mái không?"},
+          {"en": "Have you tried any Vietnamese food?", "vi": "Anh/chị đã thử món Việt nào chưa?"}
+        ]},
+        {"type": "choice", "question": "Câu hỏi xã giao nào phù hợp khi mới gặp đối tác?", "options": ["How was your flight?", "How much do you earn?", "How old are you?"], "answer": 0, "explain": "Hỏi về chuyến bay là chủ đề an toàn. Hỏi thu nhập hay tuổi dễ gây khó chịu."},
+        {"type": "fill", "sentence": "Is this your first ___ to Vietnam?", "options": ["visit", "visiting", "visitor"], "answer": 0, "explain": "'First visit to + nơi chốn' = lần đầu đến thăm."},
+        {"type": "order", "vi": "Để tôi đưa anh/chị đi tham quan.", "answer": "Let me show you around", "explain": "'Show someone around' = dẫn ai đi tham quan một nơi."},
+        {"type": "listen", "text": "Your new office is very impressive.", "options": ["Văn phòng mới của anh/chị rất ấn tượng.", "Văn phòng mới hơi nhỏ.", "Văn phòng mới ở rất xa."], "answer": 0, "explain": "'Impressive' = ấn tượng."},
+        {"type": "speak", "text": "Welcome to our office. How was your flight?", "vi": "Chào mừng đến văn phòng chúng tôi. Chuyến bay của anh/chị thế nào?"}
+      ]
+    },
+    {
+      "id": "u08l2",
+      "title": "Bàn về hợp tác",
+      "minutes": 9,
+      "steps": [
+        {"type": "vocab", "words": ["u08v03", "u08v04", "u08v05", "u08v06", "u08v07", "u08v08", "u08v13", "u08v16", "u08v17", "u08v18", "u08v20", "u08v21", "u08v22", "u08v27"]},
+        {"type": "dialogue", "title": "Đàm phán điều khoản", "lines": [
+          {"speaker": "Ms. Green", "en": "Thank you for this opportunity. We are looking for a long-term supplier.", "vi": "Cảm ơn anh đã cho chúng tôi cơ hội này. Chúng tôi đang tìm một nhà cung cấp lâu dài."},
+          {"speaker": "Mr. Son", "en": "We'd be happy to work with you. We offer competitive prices and fast delivery.", "vi": "Chúng tôi rất vui được hợp tác. Chúng tôi có giá cạnh tranh và giao hàng nhanh."},
+          {"speaker": "Ms. Green", "en": "What are your payment terms?", "vi": "Điều khoản thanh toán của anh thế nào?"},
+          {"speaker": "Mr. Son", "en": "Usually thirty days, but we can be flexible for large orders.", "vi": "Thường là ba mươi ngày, nhưng với đơn hàng lớn chúng tôi có thể linh hoạt."},
+          {"speaker": "Ms. Green", "en": "That sounds good. Could you send us a draft contract?", "vi": "Nghe hợp lý. Anh gửi chúng tôi bản hợp đồng dự thảo nhé?"},
+          {"speaker": "Mr. Son", "en": "Certainly. We look forward to working with you.", "vi": "Chắc chắn rồi. Chúng tôi mong được hợp tác với chị."}
+        ]},
+        {"type": "grammar", "title": "look forward to + V-ing", "explain": "'Look forward to' nghĩa là mong chờ. Chữ 'to' ở đây là giới từ, nên động từ phía sau phải ở dạng -ing (không dùng động từ nguyên mẫu). Đây là lỗi rất phổ biến.", "examples": [
+          {"en": "We look forward to working with you.", "vi": "Chúng tôi mong được hợp tác với quý vị."},
+          {"en": "I look forward to meeting you in person.", "vi": "Tôi mong được gặp trực tiếp anh/chị."}
+        ]},
+        {"type": "fill", "sentence": "We look forward to ___ with you.", "options": ["working", "work", "worked"], "answer": 0, "explain": "Sau 'look forward to' dùng V-ing: working."},
+        {"type": "choice", "question": "Đối tác hỏi \"What are your payment terms?\" Họ muốn biết:", "options": ["Điều khoản thanh toán", "Giá sản phẩm", "Thời gian giao hàng"], "answer": 0, "explain": "'Payment terms' = điều khoản thanh toán (ví dụ: trả trong 30 ngày)."},
+        {"type": "order", "vi": "Chúng tôi mong xây dựng mối quan hệ lâu dài.", "answer": "We hope to build a long-term relationship", "explain": "'Hope to + động từ' = mong muốn làm gì."},
+        {"type": "listen", "text": "We can be flexible for large orders.", "options": ["Với đơn hàng lớn, chúng tôi có thể linh hoạt.", "Chúng tôi không nhận đơn hàng lớn.", "Đơn hàng lớn phải trả trước."], "answer": 0, "explain": "'Flexible' = linh hoạt."},
+        {"type": "speak", "text": "We look forward to working with you.", "vi": "Chúng tôi mong được hợp tác với quý vị."}
+      ]
+    }
+  ]
+}

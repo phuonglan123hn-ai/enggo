@@ -1,0 +1,91 @@
+{
+  "id": "u04",
+  "group": "daily",
+  "title": "Sức khỏe và khám bệnh",
+  "title_en": "Health & Seeing a Doctor",
+  "level": "A2",
+  "description": "Mô tả triệu chứng, hiểu lời khuyên của bác sĩ, mua thuốc ở hiệu thuốc.",
+  "icon": "health",
+  "vocabulary": [
+    {"id": "u04v01", "word": "headache", "ipa": "/ˈhedeɪk/", "pos": "danh từ", "meaning": "đau đầu", "example": "I've had a headache since this morning.", "example_vi": "Tôi bị đau đầu từ sáng nay."},
+    {"id": "u04v02", "word": "fever", "ipa": "/ˈfiːvə(r)/", "pos": "danh từ", "meaning": "sốt", "example": "My son has a high fever.", "example_vi": "Con trai tôi bị sốt cao."},
+    {"id": "u04v03", "word": "cough", "ipa": "/kɒf/", "pos": "danh từ, động từ", "meaning": "ho", "example": "I have a dry cough at night.", "example_vi": "Tôi bị ho khan vào ban đêm."},
+    {"id": "u04v04", "word": "sore throat", "ipa": "/ˌsɔː ˈθrəʊt/", "pos": "danh từ", "meaning": "đau họng", "example": "I have a sore throat and a runny nose.", "example_vi": "Tôi bị đau họng và sổ mũi."},
+    {"id": "u04v05", "word": "stomachache", "ipa": "/ˈstʌməkeɪk/", "pos": "danh từ", "meaning": "đau bụng", "example": "I've had a stomachache after dinner.", "example_vi": "Tôi bị đau bụng sau bữa tối."},
+    {"id": "u04v06", "word": "dizzy", "ipa": "/ˈdɪzi/", "pos": "tính từ", "meaning": "chóng mặt", "example": "I feel dizzy when I stand up quickly.", "example_vi": "Tôi thấy chóng mặt khi đứng dậy nhanh."},
+    {"id": "u04v07", "word": "blood pressure", "ipa": "/ˈblʌd preʃə(r)/", "pos": "danh từ", "meaning": "huyết áp", "example": "The nurse will check your blood pressure.", "example_vi": "Y tá sẽ đo huyết áp cho anh/chị."},
+    {"id": "u04v08", "word": "prescription", "ipa": "/prɪˈskrɪpʃn/", "pos": "danh từ", "meaning": "đơn thuốc", "example": "You need a prescription for this medicine.", "example_vi": "Thuốc này cần có đơn của bác sĩ."},
+    {"id": "u04v09", "word": "pharmacy", "ipa": "/ˈfɑːməsi/", "pos": "danh từ", "meaning": "hiệu thuốc", "example": "Is there a pharmacy near the hotel?", "example_vi": "Gần khách sạn có hiệu thuốc nào không?"},
+    {"id": "u04v10", "word": "symptom", "ipa": "/ˈsɪmptəm/", "pos": "danh từ", "meaning": "triệu chứng", "example": "What are your symptoms?", "example_vi": "Anh/chị có những triệu chứng gì?"},
+    {"id": "u04v11", "word": "pain", "ipa": "/peɪn/", "pos": "danh từ", "meaning": "cơn đau", "example": "I have a sharp pain in my knee.", "example_vi": "Tôi bị đau nhói ở đầu gối."},
+    {"id": "u04v12", "word": "medicine", "ipa": "/ˈmedsn/", "pos": "danh từ", "meaning": "thuốc", "example": "Take this medicine after meals.", "example_vi": "Uống thuốc này sau bữa ăn."},
+    {"id": "u04v13", "word": "tablet", "ipa": "/ˈtæblət/", "pos": "danh từ", "meaning": "viên thuốc", "example": "Take two tablets twice a day.", "example_vi": "Uống hai viên, ngày hai lần."},
+    {"id": "u04v14", "word": "side effect", "ipa": "/ˈsaɪd ɪfekt/", "pos": "danh từ", "meaning": "tác dụng phụ", "example": "Does this medicine have any side effects?", "example_vi": "Thuốc này có tác dụng phụ gì không?"},
+    {"id": "u04v15", "word": "check-up", "ipa": "/ˈtʃek ʌp/", "pos": "danh từ", "meaning": "khám sức khỏe định kỳ", "example": "I have a check-up every year.", "example_vi": "Năm nào tôi cũng đi khám sức khỏe định kỳ."},
+    {"id": "u04v16", "word": "insurance", "ipa": "/ɪnˈʃʊərəns/", "pos": "danh từ", "meaning": "bảo hiểm", "example": "Does my travel insurance cover this?", "example_vi": "Bảo hiểm du lịch của tôi có chi trả khoản này không?"},
+    {"id": "u04v17", "word": "emergency", "ipa": "/iˈmɜːdʒənsi/", "pos": "danh từ", "meaning": "tình huống khẩn cấp, cấp cứu", "example": "In an emergency, call 115.", "example_vi": "Trường hợp khẩn cấp, hãy gọi 115."},
+    {"id": "u04v18", "word": "injection", "ipa": "/ɪnˈdʒekʃn/", "pos": "danh từ", "meaning": "mũi tiêm", "example": "The doctor gave me an injection.", "example_vi": "Bác sĩ đã tiêm cho tôi một mũi."},
+    {"id": "u04v19", "word": "diabetes", "ipa": "/ˌdaɪəˈbiːtiːz/", "pos": "danh từ", "meaning": "bệnh tiểu đường", "example": "My mother has diabetes, so she avoids sugar.", "example_vi": "Mẹ tôi bị tiểu đường nên bà kiêng đường."},
+    {"id": "u04v20", "word": "cholesterol", "ipa": "/kəˈlestərɒl/", "pos": "danh từ", "meaning": "mỡ máu (cholesterol)", "example": "My cholesterol is a little high.", "example_vi": "Mỡ máu của tôi hơi cao."},
+    {"id": "u04v21", "word": "back pain", "ipa": "/ˈbæk peɪn/", "pos": "danh từ", "meaning": "đau lưng", "example": "Sitting all day gives me back pain.", "example_vi": "Ngồi cả ngày khiến tôi bị đau lưng."},
+    {"id": "u04v22", "word": "rest", "ipa": "/rest/", "pos": "danh từ, động từ", "meaning": "nghỉ ngơi", "example": "You should get plenty of rest.", "example_vi": "Anh/chị nên nghỉ ngơi nhiều."},
+    {"id": "u04v23", "word": "recover", "ipa": "/rɪˈkʌvə(r)/", "pos": "động từ", "meaning": "hồi phục", "example": "You'll recover in a few days.", "example_vi": "Vài ngày nữa anh/chị sẽ hồi phục."},
+    {"id": "u04v24", "word": "swollen", "ipa": "/ˈswəʊlən/", "pos": "tính từ", "meaning": "bị sưng", "example": "My ankle is swollen.", "example_vi": "Mắt cá chân tôi bị sưng."},
+    {"id": "u04v25", "word": "nurse", "ipa": "/nɜːs/", "pos": "danh từ", "meaning": "y tá", "example": "The nurse will call your name.", "example_vi": "Y tá sẽ gọi tên anh/chị."},
+    {"id": "u04v26", "word": "specialist", "ipa": "/ˈspeʃəlɪst/", "pos": "danh từ", "meaning": "bác sĩ chuyên khoa", "example": "I'd like to see a heart specialist.", "example_vi": "Tôi muốn gặp bác sĩ chuyên khoa tim."},
+    {"id": "u04v27", "word": "dosage", "ipa": "/ˈdəʊsɪdʒ/", "pos": "danh từ", "meaning": "liều lượng", "example": "Please don't change the dosage yourself.", "example_vi": "Vui lòng không tự ý thay đổi liều lượng."},
+    {"id": "u04v28", "word": "exercise", "ipa": "/ˈeksəsaɪz/", "pos": "danh từ, động từ", "meaning": "tập thể dục", "example": "Try to exercise for thirty minutes a day.", "example_vi": "Hãy cố gắng tập thể dục ba mươi phút mỗi ngày."}
+  ],
+  "lessons": [
+    {
+      "id": "u04l1",
+      "title": "Mô tả triệu chứng",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u04v01", "u04v02", "u04v03", "u04v04", "u04v05", "u04v06", "u04v07", "u04v10", "u04v11", "u04v15", "u04v21", "u04v24", "u04v25", "u04v26"]},
+        {"type": "dialogue", "title": "Tại phòng khám", "lines": [
+          {"speaker": "Doctor", "en": "Good morning. What seems to be the problem?", "vi": "Chào anh. Anh thấy không khỏe ở đâu?"},
+          {"speaker": "Mr. Phuc", "en": "I have a sore throat and a bad cough.", "vi": "Tôi bị đau họng và ho nhiều."},
+          {"speaker": "Doctor", "en": "How long have you had these symptoms?", "vi": "Anh bị những triệu chứng này bao lâu rồi?"},
+          {"speaker": "Mr. Phuc", "en": "I've had them for three days. I also feel a bit dizzy.", "vi": "Tôi bị ba ngày rồi. Tôi cũng thấy hơi chóng mặt."},
+          {"speaker": "Doctor", "en": "Let me check your blood pressure and temperature.", "vi": "Để tôi đo huyết áp và nhiệt độ cho anh."}
+        ]},
+        {"type": "grammar", "title": "Nói về bệnh và thời gian bị bệnh", "explain": "Dùng 'I have a/an + bệnh' để nói đang bị gì (I have a headache). Để nói bị bao lâu rồi, dùng 'I've had it for + khoảng thời gian' hoặc 'since + mốc thời gian'.", "examples": [
+          {"en": "I have a fever.", "vi": "Tôi bị sốt."},
+          {"en": "I've had a cough for a week.", "vi": "Tôi bị ho một tuần nay."},
+          {"en": "I've had back pain since Monday.", "vi": "Tôi bị đau lưng từ thứ Hai."}
+        ]},
+        {"type": "fill", "sentence": "I've had this headache ___ three days.", "options": ["for", "since", "from"], "answer": 0, "explain": "'For' đi với khoảng thời gian (three days); 'since' đi với mốc thời gian (since Monday)."},
+        {"type": "choice", "question": "\"What seems to be the problem?\" bác sĩ hỏi gì?", "options": ["Anh/chị thấy không khỏe ở đâu?", "Anh/chị có bảo hiểm không?", "Anh/chị muốn gặp ai?"], "answer": 0, "explain": "Đây là câu hỏi quen thuộc của bác sĩ để hỏi về tình trạng bệnh."},
+        {"type": "order", "vi": "Tôi thấy chóng mặt khi đứng dậy.", "answer": "I feel dizzy when I stand up", "explain": "'Feel + tính từ' để mô tả cảm giác: feel dizzy, feel tired."},
+        {"type": "listen", "text": "My ankle is swollen.", "options": ["Mắt cá chân tôi bị sưng.", "Tôi bị đau họng.", "Tôi bị sốt cao."], "answer": 0, "explain": "'Ankle' = mắt cá chân, 'swollen' = bị sưng."},
+        {"type": "speak", "text": "I have a sore throat and a bad cough.", "vi": "Tôi bị đau họng và ho nhiều."}
+      ]
+    },
+    {
+      "id": "u04l2",
+      "title": "Lời khuyên và mua thuốc",
+      "minutes": 7,
+      "steps": [
+        {"type": "vocab", "words": ["u04v08", "u04v09", "u04v12", "u04v13", "u04v14", "u04v16", "u04v17", "u04v18", "u04v19", "u04v20", "u04v22", "u04v23", "u04v27", "u04v28"]},
+        {"type": "dialogue", "title": "Tại hiệu thuốc", "lines": [
+          {"speaker": "Pharmacist", "en": "Hello. Do you have a prescription?", "vi": "Xin chào. Chị có đơn thuốc không?"},
+          {"speaker": "Mrs. Hanh", "en": "Yes, here it is. How should I take this medicine?", "vi": "Có, đây ạ. Tôi nên uống thuốc này thế nào?"},
+          {"speaker": "Pharmacist", "en": "Take one tablet three times a day, after meals.", "vi": "Uống một viên, ngày ba lần, sau bữa ăn."},
+          {"speaker": "Mrs. Hanh", "en": "Does it have any side effects?", "vi": "Thuốc có tác dụng phụ gì không?"},
+          {"speaker": "Pharmacist", "en": "It may make you sleepy, so you shouldn't drive after taking it.", "vi": "Thuốc có thể gây buồn ngủ, nên chị không nên lái xe sau khi uống."},
+          {"speaker": "Mrs. Hanh", "en": "I see. Thank you for your advice.", "vi": "Tôi hiểu rồi. Cảm ơn lời khuyên của anh."}
+        ]},
+        {"type": "grammar", "title": "Lời khuyên với should / shouldn't", "explain": "'Should' + động từ nguyên mẫu = nên làm gì. 'Shouldn't' = không nên. Động từ sau 'should' không thêm -s, kể cả với he/she.", "examples": [
+          {"en": "You should drink more water.", "vi": "Anh/chị nên uống nhiều nước hơn."},
+          {"en": "He shouldn't eat too much salt.", "vi": "Anh ấy không nên ăn quá mặn."}
+        ]},
+        {"type": "fill", "sentence": "You ___ get plenty of rest.", "options": ["should", "shoulds", "should to"], "answer": 0, "explain": "'Should' luôn giữ nguyên và theo sau là động từ nguyên mẫu không 'to'."},
+        {"type": "choice", "question": "\"Take two tablets twice a day\" nghĩa là:", "options": ["Uống hai viên, ngày hai lần.", "Uống một viên, ngày hai lần.", "Uống hai viên một lần duy nhất."], "answer": 0, "explain": "'Twice a day' = ngày hai lần."},
+        {"type": "order", "vi": "Thuốc này có tác dụng phụ gì không?", "answer": "Does this medicine have any side effects", "explain": "Câu hỏi với 'Does' + chủ ngữ + have + any..."},
+        {"type": "listen", "text": "You shouldn't drive after taking this medicine.", "options": ["Không nên lái xe sau khi uống thuốc này.", "Nên uống thuốc trước khi lái xe.", "Thuốc này giúp lái xe tỉnh táo."], "answer": 0, "explain": "'Shouldn't' = không nên."},
+        {"type": "speak", "text": "How should I take this medicine?", "vi": "Tôi nên uống thuốc này thế nào?"}
+      ]
+    }
+  ]
+}

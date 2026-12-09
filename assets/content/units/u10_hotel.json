@@ -1,0 +1,91 @@
+{
+  "id": "u10",
+  "group": "travel",
+  "title": "Khách sạn",
+  "title_en": "At the Hotel",
+  "level": "A2",
+  "description": "Đặt phòng, nhận và trả phòng, yêu cầu dịch vụ và phản ánh sự cố.",
+  "icon": "hotel",
+  "vocabulary": [
+    {"id": "u10v01", "word": "book", "ipa": "/bʊk/", "pos": "động từ", "meaning": "đặt (phòng, vé)", "example": "I'd like to book a room for two nights.", "example_vi": "Tôi muốn đặt một phòng trong hai đêm."},
+    {"id": "u10v02", "word": "single room", "ipa": "/ˌsɪŋɡl ˈruːm/", "pos": "danh từ", "meaning": "phòng đơn", "example": "A single room costs sixty dollars a night.", "example_vi": "Phòng đơn giá sáu mươi đô một đêm."},
+    {"id": "u10v03", "word": "double room", "ipa": "/ˌdʌbl ˈruːm/", "pos": "danh từ", "meaning": "phòng đôi (một giường lớn)", "example": "We'd like a double room with a sea view.", "example_vi": "Chúng tôi muốn phòng đôi nhìn ra biển."},
+    {"id": "u10v04", "word": "twin room", "ipa": "/ˌtwɪn ˈruːm/", "pos": "danh từ", "meaning": "phòng hai giường đơn", "example": "My colleague and I need a twin room.", "example_vi": "Tôi và đồng nghiệp cần một phòng hai giường đơn."},
+    {"id": "u10v05", "word": "check out", "ipa": "/ˌtʃek ˈaʊt/", "pos": "cụm động từ", "meaning": "trả phòng", "example": "What time do we have to check out?", "example_vi": "Mấy giờ chúng tôi phải trả phòng?"},
+    {"id": "u10v06", "word": "key card", "ipa": "/ˈkiː kɑːd/", "pos": "danh từ", "meaning": "thẻ khóa phòng", "example": "My key card doesn't work.", "example_vi": "Thẻ khóa phòng của tôi không dùng được."},
+    {"id": "u10v07", "word": "deposit", "ipa": "/dɪˈpɒzɪt/", "pos": "danh từ", "meaning": "tiền đặt cọc", "example": "We need a deposit of one hundred dollars.", "example_vi": "Chúng tôi cần một khoản đặt cọc một trăm đô."},
+    {"id": "u10v08", "word": "breakfast included", "ipa": "/ˈbrekfəst ɪnˈkluːdɪd/", "pos": "cụm từ", "meaning": "bao gồm bữa sáng", "example": "Is breakfast included in the price?", "example_vi": "Giá phòng có bao gồm bữa sáng không?"},
+    {"id": "u10v09", "word": "front desk", "ipa": "/ˌfrʌnt ˈdesk/", "pos": "danh từ", "meaning": "quầy lễ tân", "example": "Please leave your key at the front desk.", "example_vi": "Vui lòng để lại chìa khóa ở quầy lễ tân."},
+    {"id": "u10v10", "word": "room service", "ipa": "/ˈruːm sɜːvɪs/", "pos": "danh từ", "meaning": "dịch vụ phục vụ tại phòng", "example": "I'd like to order room service.", "example_vi": "Tôi muốn gọi đồ ăn lên phòng."},
+    {"id": "u10v11", "word": "housekeeping", "ipa": "/ˈhaʊskiːpɪŋ/", "pos": "danh từ", "meaning": "bộ phận buồng phòng", "example": "Could you ask housekeeping to clean my room?", "example_vi": "Anh/chị nhờ bộ phận buồng phòng dọn phòng tôi được không?"},
+    {"id": "u10v12", "word": "towel", "ipa": "/ˈtaʊəl/", "pos": "danh từ", "meaning": "khăn tắm", "example": "Could I have two extra towels, please?", "example_vi": "Cho tôi thêm hai khăn tắm được không?"},
+    {"id": "u10v13", "word": "air conditioning", "ipa": "/ˈeə kəndɪʃənɪŋ/", "pos": "danh từ", "meaning": "điều hòa", "example": "The air conditioning isn't working.", "example_vi": "Điều hòa không hoạt động."},
+    {"id": "u10v14", "word": "Wi-Fi password", "ipa": "/ˈwaɪ faɪ ˈpɑːswɜːd/", "pos": "danh từ", "meaning": "mật khẩu Wi-Fi", "example": "What's the Wi-Fi password?", "example_vi": "Mật khẩu Wi-Fi là gì?"},
+    {"id": "u10v15", "word": "lift", "ipa": "/lɪft/", "pos": "danh từ", "meaning": "thang máy", "example": "The lift is on your left.", "example_vi": "Thang máy ở bên trái anh/chị."},
+    {"id": "u10v16", "word": "floor", "ipa": "/flɔː(r)/", "pos": "danh từ", "meaning": "tầng", "example": "Your room is on the fifth floor.", "example_vi": "Phòng của anh/chị ở tầng năm."},
+    {"id": "u10v17", "word": "view", "ipa": "/vjuː/", "pos": "danh từ", "meaning": "tầm nhìn, quang cảnh", "example": "The room has a beautiful view of the lake.", "example_vi": "Phòng có tầm nhìn đẹp ra hồ."},
+    {"id": "u10v18", "word": "facilities", "ipa": "/fəˈsɪlətiz/", "pos": "danh từ", "meaning": "cơ sở vật chất, tiện nghi", "example": "The hotel has a gym and other facilities.", "example_vi": "Khách sạn có phòng tập và các tiện nghi khác."},
+    {"id": "u10v19", "word": "complaint", "ipa": "/kəmˈpleɪnt/", "pos": "danh từ", "meaning": "lời phàn nàn", "example": "I'm sorry, but I have a complaint about my room.", "example_vi": "Xin lỗi, tôi có điều muốn phản ánh về phòng của mình."},
+    {"id": "u10v20", "word": "noisy", "ipa": "/ˈnɔɪzi/", "pos": "tính từ", "meaning": "ồn ào", "example": "The room next to mine is very noisy.", "example_vi": "Phòng bên cạnh rất ồn."},
+    {"id": "u10v21", "word": "broken", "ipa": "/ˈbrəʊkən/", "pos": "tính từ", "meaning": "bị hỏng", "example": "The shower is broken.", "example_vi": "Vòi sen bị hỏng."},
+    {"id": "u10v22", "word": "late check-out", "ipa": "/ˌleɪt ˈtʃek aʊt/", "pos": "danh từ", "meaning": "trả phòng muộn", "example": "Is a late check-out possible?", "example_vi": "Tôi trả phòng muộn được không?"},
+    {"id": "u10v23", "word": "wake-up call", "ipa": "/ˈweɪk ʌp kɔːl/", "pos": "danh từ", "meaning": "cuộc gọi báo thức", "example": "Could I have a wake-up call at six?", "example_vi": "Gọi báo thức cho tôi lúc sáu giờ được không?"},
+    {"id": "u10v24", "word": "luggage storage", "ipa": "/ˈlʌɡɪdʒ ˌstɔːrɪdʒ/", "pos": "danh từ", "meaning": "nơi gửi hành lý", "example": "Do you have luggage storage after check-out?", "example_vi": "Sau khi trả phòng có chỗ gửi hành lý không?"},
+    {"id": "u10v25", "word": "guest", "ipa": "/ɡest/", "pos": "danh từ", "meaning": "khách", "example": "Breakfast is free for all hotel guests.", "example_vi": "Bữa sáng miễn phí cho tất cả khách của khách sạn."},
+    {"id": "u10v26", "word": "stay", "ipa": "/steɪ/", "pos": "danh từ, động từ", "meaning": "kỳ lưu trú; ở lại", "example": "Enjoy your stay with us.", "example_vi": "Chúc quý khách có kỳ nghỉ vui vẻ."},
+    {"id": "u10v27", "word": "vacancy", "ipa": "/ˈveɪkənsi/", "pos": "danh từ", "meaning": "phòng trống", "example": "Do you have any vacancies for tonight?", "example_vi": "Tối nay còn phòng trống không?"},
+    {"id": "u10v28", "word": "amenities", "ipa": "/əˈmiːnətiz/", "pos": "danh từ", "meaning": "tiện ích (trong phòng, khách sạn)", "example": "The room amenities include a kettle and a safe.", "example_vi": "Tiện ích trong phòng có ấm đun nước và két sắt."}
+  ],
+  "lessons": [
+    {
+      "id": "u10l1",
+      "title": "Nhận phòng",
+      "minutes": 8,
+      "steps": [
+        {"type": "vocab", "words": ["u10v01", "u10v02", "u10v03", "u10v04", "u10v06", "u10v07", "u10v08", "u10v09", "u10v14", "u10v15", "u10v16", "u10v17", "u10v25", "u10v27"]},
+        {"type": "dialogue", "title": "Tại quầy lễ tân", "lines": [
+          {"speaker": "Receptionist", "en": "Good evening. Welcome to the Riverside Hotel.", "vi": "Chào buổi tối. Chào mừng quý khách đến khách sạn Riverside."},
+          {"speaker": "Mr. Tam", "en": "Good evening. I have a reservation under the name Tran.", "vi": "Chào chị. Tôi đã đặt phòng tên Trần."},
+          {"speaker": "Receptionist", "en": "Yes, a double room for three nights. May I see your passport?", "vi": "Vâng, phòng đôi ba đêm. Cho tôi xem hộ chiếu của anh."},
+          {"speaker": "Mr. Tam", "en": "Here you are. Is breakfast included?", "vi": "Đây ạ. Có bao gồm bữa sáng không?"},
+          {"speaker": "Receptionist", "en": "Yes, breakfast is from 6:30 to 10. Your room is on the fifth floor, and the lift is on your left.", "vi": "Có, bữa sáng từ 6 giờ 30 đến 10 giờ. Phòng anh ở tầng năm, thang máy bên trái."},
+          {"speaker": "Mr. Tam", "en": "Thank you. And what's the Wi-Fi password?", "vi": "Cảm ơn chị. Mật khẩu Wi-Fi là gì?"}
+        ]},
+        {"type": "grammar", "title": "Câu hỏi Yes/No với 'Is...?' và 'Do you have...?'", "explain": "Để hỏi về dịch vụ: 'Is + danh từ + tính từ/phân từ?' (Is breakfast included?) hoặc 'Do you have + danh từ?' (Do you have a gym?). Trả lời ngắn: 'Yes, it is / No, it isn't', 'Yes, we do / No, we don't'.", "examples": [
+          {"en": "Is parking free?", "vi": "Đỗ xe có miễn phí không?"},
+          {"en": "Do you have a room with a view?", "vi": "Có phòng có tầm nhìn đẹp không?"}
+        ]},
+        {"type": "fill", "sentence": "___ you have any vacancies for tonight?", "options": ["Do", "Are", "Is"], "answer": 0, "explain": "Câu hỏi với động từ 'have' dùng trợ động từ 'Do'."},
+        {"type": "choice", "question": "Bạn đi cùng đồng nghiệp và muốn hai giường riêng. Bạn đặt:", "options": ["a twin room", "a double room", "a single room"], "answer": 0, "explain": "'Twin room' có hai giường đơn; 'double room' có một giường lớn."},
+        {"type": "order", "vi": "Tôi đã đặt phòng tên Trần.", "answer": "I have a reservation under the name Tran", "explain": "'Under the name...' = đứng tên ai."},
+        {"type": "listen", "text": "Your room is on the fifth floor.", "options": ["Phòng của anh/chị ở tầng năm.", "Phòng của anh/chị số năm.", "Phòng của anh/chị chưa sẵn sàng."], "answer": 0, "explain": "'On the fifth floor' = ở tầng năm."},
+        {"type": "speak", "text": "I have a reservation under the name Tran.", "vi": "Tôi đã đặt phòng tên Trần."}
+      ]
+    },
+    {
+      "id": "u10l2",
+      "title": "Yêu cầu dịch vụ và phản ánh sự cố",
+      "minutes": 7,
+      "steps": [
+        {"type": "vocab", "words": ["u10v05", "u10v10", "u10v11", "u10v12", "u10v13", "u10v18", "u10v19", "u10v20", "u10v21", "u10v22", "u10v23", "u10v24", "u10v26", "u10v28"]},
+        {"type": "dialogue", "title": "Gọi xuống lễ tân", "lines": [
+          {"speaker": "Mrs. Yen", "en": "Hello, this is room 508. I'm sorry, but the air conditioning isn't working.", "vi": "Xin chào, đây là phòng 508. Xin lỗi, điều hòa không hoạt động."},
+          {"speaker": "Receptionist", "en": "I'm very sorry about that. I'll send someone up right away.", "vi": "Chúng tôi rất xin lỗi. Tôi sẽ cho người lên ngay."},
+          {"speaker": "Mrs. Yen", "en": "Thank you. Could I also have two extra towels?", "vi": "Cảm ơn. Cho tôi thêm hai khăn tắm được không?"},
+          {"speaker": "Receptionist", "en": "Of course. Housekeeping will bring them in ten minutes.", "vi": "Dạ được. Bộ phận buồng phòng sẽ mang lên sau mười phút."},
+          {"speaker": "Mrs. Yen", "en": "And is a late check-out possible tomorrow? Our flight is in the evening.", "vi": "Ngày mai tôi trả phòng muộn được không? Chuyến bay của chúng tôi vào buổi tối."},
+          {"speaker": "Receptionist", "en": "You can check out at 2 p.m. at no extra charge.", "vi": "Chị có thể trả phòng lúc 2 giờ chiều mà không mất thêm phí."}
+        ]},
+        {"type": "grammar", "title": "Nói về đồ vật bị hỏng", "explain": "Dùng 'The ... isn't working' (đang không hoạt động) hoặc 'The ... doesn't work' (không dùng được) để báo sự cố. Bắt đầu bằng 'I'm sorry, but...' giúp lời phản ánh nhẹ nhàng, lịch sự.", "examples": [
+          {"en": "I'm sorry, but the TV isn't working.", "vi": "Xin lỗi, ti vi không hoạt động."},
+          {"en": "The shower is broken.", "vi": "Vòi sen bị hỏng."}
+        ]},
+        {"type": "fill", "sentence": "I'm sorry, but the air conditioning ___ working.", "options": ["isn't", "doesn't", "not"], "answer": 0, "explain": "Thì hiện tại tiếp diễn: is not (isn't) + working."},
+        {"type": "choice", "question": "Bạn muốn được gọi báo thức lúc 6 giờ sáng. Bạn nói:", "options": ["Could I have a wake-up call at six, please?", "Please wake up me six.", "I want call six morning."], "answer": 0, "explain": "'Wake-up call' là dịch vụ gọi báo thức của khách sạn."},
+        {"type": "order", "vi": "Tôi trả phòng muộn được không?", "answer": "Is a late check-out possible", "explain": "'Is ... possible?' = có thể ... không?"},
+        {"type": "listen", "text": "I'll send someone up right away.", "options": ["Tôi sẽ cho người lên ngay.", "Tôi sẽ gọi lại sau.", "Tôi không thể giúp được."], "answer": 0, "explain": "'Right away' = ngay lập tức."},
+        {"type": "speak", "text": "I'm sorry, but the air conditioning isn't working.", "vi": "Xin lỗi, điều hòa không hoạt động."}
+      ]
+    }
+  ]
+}

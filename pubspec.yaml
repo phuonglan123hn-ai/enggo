@@ -1,0 +1,65 @@
+name: enggo
+description: Ứng dụng học tiếng Anh cho người Việt trưởng thành, đang đi làm.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.3
+  google_fonts: ^6.2.1
+  flutter_tts: ^4.2.0
+  just_audio: ^0.9.42
+  speech_to_text: ^7.0.0
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  flutter_timezone: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/
+    - assets/content/units/
+    # Bản ghi giọng người thật (xem RECORDING_GUIDE.md)
+    - assets/audio/female/
+    - assets/audio/male/
+    # Muốn dùng font Be Vietnam Pro khi không có mạng: đặt các tệp .ttf vào
+    # assets/google_fonts/ rồi bỏ dấu # ở dòng dưới (google_fonts sẽ tự dùng bản đóng gói).
+    # - assets/google_fonts/
+
+# Biểu tượng ứng dụng (adaptive icon): dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/icon.png
+  adaptive_icon_background: "#1E3A8A"
+  adaptive_icon_foreground: assets/icon/icon_foreground.png
+  adaptive_icon_monochrome: assets/icon/icon_monochrome.png
+  remove_alpha_ios: true
+  min_sdk_android: 21
+
+# Màn hình chờ: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#1E3A8A"
+  color_dark: "#0B1120"
+  image: assets/icon/splash_logo.png
+  android_12:
+    color: "#1E3A8A"
+    color_dark: "#0B1120"
+    image: assets/icon/splash_android12.png
+    icon_background_color: "#1E3A8A"
+    icon_background_color_dark: "#12204A"

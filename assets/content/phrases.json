@@ -1,0 +1,134 @@
+{
+  "categories": [
+    {
+      "id": "email_open",
+      "title": "Mở đầu email",
+      "phrases": [
+        {"id": "p001", "en": "Dear Mr. Smith,", "vi": "Kính gửi ông Smith,", "note": "Dùng họ (surname), không dùng tên riêng, khi viết trang trọng."},
+        {"id": "p002", "en": "Dear Sir or Madam,", "vi": "Kính gửi Quý ông/bà,", "note": "Khi không biết tên người nhận."},
+        {"id": "p003", "en": "I hope this email finds you well.", "vi": "Hy vọng anh/chị vẫn khỏe.", "note": "Câu mở đầu thân thiện, phổ biến."},
+        {"id": "p004", "en": "Thank you for your email.", "vi": "Cảm ơn anh/chị đã gửi email.", "note": "Mở đầu khi trả lời thư."},
+        {"id": "p005", "en": "I am writing to enquire about your services.", "vi": "Tôi viết thư để hỏi thông tin về dịch vụ của quý công ty.", "note": ""},
+        {"id": "p006", "en": "I am writing with regard to your order no. 2045.", "vi": "Tôi viết thư liên quan đến đơn hàng số 2045 của anh/chị.", "note": ""},
+        {"id": "p007", "en": "Further to our phone call this morning, ...", "vi": "Tiếp theo cuộc điện thoại sáng nay, ...", "note": "Nhắc lại cuộc trao đổi trước đó."}
+      ]
+    },
+    {
+      "id": "email_body",
+      "title": "Đề nghị và gửi tài liệu",
+      "phrases": [
+        {"id": "p008", "en": "Please find attached the report for May.", "vi": "Xin gửi kèm báo cáo tháng Năm.", "note": ""},
+        {"id": "p009", "en": "I would be grateful if you could send me the price list.", "vi": "Tôi rất cảm ơn nếu anh/chị có thể gửi tôi bảng giá.", "note": "Rất lịch sự, dùng với khách hàng hoặc cấp trên."},
+        {"id": "p010", "en": "Could you please confirm the delivery date?", "vi": "Anh/chị vui lòng xác nhận ngày giao hàng được không?", "note": ""},
+        {"id": "p011", "en": "Just a quick reminder that the deadline is this Friday.", "vi": "Xin nhắc nhẹ hạn chót là thứ Sáu tuần này.", "note": "Nhắc việc nhẹ nhàng, không gây áp lực."},
+        {"id": "p012", "en": "I apologise for the late reply.", "vi": "Tôi xin lỗi vì trả lời muộn.", "note": ""},
+        {"id": "p013", "en": "We are pleased to inform you that your application has been approved.", "vi": "Chúng tôi vui mừng thông báo hồ sơ của anh/chị đã được phê duyệt.", "note": ""},
+        {"id": "p014", "en": "Unfortunately, we are unable to meet the deadline.", "vi": "Rất tiếc, chúng tôi không thể kịp hạn chót.", "note": "Báo tin không tốt một cách lịch sự."},
+        {"id": "p015", "en": "I have copied in my colleague, Ms. Hoa, who will handle this.", "vi": "Tôi đã cc đồng nghiệp của tôi, chị Hoa, người sẽ phụ trách việc này.", "note": ""}
+      ]
+    },
+    {
+      "id": "email_close",
+      "title": "Kết thúc email",
+      "phrases": [
+        {"id": "p016", "en": "Please let me know if you have any questions.", "vi": "Vui lòng cho tôi biết nếu anh/chị có câu hỏi.", "note": ""},
+        {"id": "p017", "en": "I look forward to hearing from you.", "vi": "Mong sớm nhận được phản hồi của anh/chị.", "note": "Sau 'look forward to' dùng V-ing."},
+        {"id": "p018", "en": "Thank you in advance for your help.", "vi": "Xin cảm ơn trước sự giúp đỡ của anh/chị.", "note": ""},
+        {"id": "p019", "en": "Best regards,", "vi": "Trân trọng,", "note": "Phổ biến nhất trong email công việc."},
+        {"id": "p020", "en": "Kind regards,", "vi": "Trân trọng,", "note": "Thân thiện hơn một chút so với 'Best regards'."},
+        {"id": "p021", "en": "Yours sincerely,", "vi": "Trân trọng,", "note": "Dùng trong thư rất trang trọng khi đã biết tên người nhận."}
+      ]
+    },
+    {
+      "id": "meeting_open",
+      "title": "Mở đầu cuộc họp",
+      "phrases": [
+        {"id": "p022", "en": "Good morning, everyone. Shall we get started?", "vi": "Chào buổi sáng mọi người. Chúng ta bắt đầu nhé?", "note": ""},
+        {"id": "p023", "en": "Thank you all for coming today.", "vi": "Cảm ơn mọi người đã đến hôm nay.", "note": ""},
+        {"id": "p024", "en": "The purpose of today's meeting is to agree on the budget.", "vi": "Mục đích cuộc họp hôm nay là thống nhất ngân sách.", "note": ""},
+        {"id": "p025", "en": "There are three items on the agenda.", "vi": "Chương trình họp có ba nội dung.", "note": ""},
+        {"id": "p026", "en": "Let's start with a quick update from each team.", "vi": "Chúng ta bắt đầu bằng phần cập nhật nhanh từ từng nhóm.", "note": ""},
+        {"id": "p027", "en": "Can everyone hear me clearly?", "vi": "Mọi người nghe tôi rõ không?", "note": "Hữu ích khi họp trực tuyến."},
+        {"id": "p028", "en": "Could you please introduce yourselves briefly?", "vi": "Mọi người giới thiệu ngắn gọn về mình nhé?", "note": ""}
+      ]
+    },
+    {
+      "id": "meeting_close",
+      "title": "Kết thúc cuộc họp",
+      "phrases": [
+        {"id": "p029", "en": "We're almost out of time, so let's wrap up.", "vi": "Chúng ta sắp hết giờ, nên hãy kết thúc tại đây.", "note": ""},
+        {"id": "p030", "en": "Let me summarise what we've agreed.", "vi": "Để tôi tóm tắt những gì chúng ta đã thống nhất.", "note": ""},
+        {"id": "p031", "en": "So, the next steps are...", "vi": "Vậy, các bước tiếp theo là...", "note": ""},
+        {"id": "p032", "en": "I'll send the minutes by the end of the day.", "vi": "Tôi sẽ gửi biên bản họp trước cuối ngày.", "note": ""},
+        {"id": "p033", "en": "Let's meet again next Tuesday at the same time.", "vi": "Chúng ta họp lại vào thứ Ba tuần sau, cùng giờ.", "note": ""},
+        {"id": "p034", "en": "Thank you, everyone. That was very productive.", "vi": "Cảm ơn mọi người. Buổi họp rất hiệu quả.", "note": ""}
+      ]
+    },
+    {
+      "id": "opinion",
+      "title": "Nêu ý kiến, đồng ý và phản đối",
+      "phrases": [
+        {"id": "p035", "en": "In my opinion, we should focus on quality.", "vi": "Theo tôi, chúng ta nên tập trung vào chất lượng.", "note": ""},
+        {"id": "p036", "en": "I completely agree with you.", "vi": "Tôi hoàn toàn đồng ý với anh/chị.", "note": ""},
+        {"id": "p037", "en": "I see your point, but I have a different view.", "vi": "Tôi hiểu ý anh/chị, nhưng tôi có quan điểm khác.", "note": "Phản đối nhẹ nhàng."},
+        {"id": "p038", "en": "I'm not sure that's the best option.", "vi": "Tôi không chắc đó là lựa chọn tốt nhất.", "note": ""},
+        {"id": "p039", "en": "Sorry to interrupt, but may I add something?", "vi": "Xin lỗi đã ngắt lời, tôi có thể bổ sung không?", "note": ""},
+        {"id": "p040", "en": "What do you think about this idea?", "vi": "Anh/chị nghĩ sao về ý tưởng này?", "note": ""}
+      ]
+    },
+    {
+      "id": "clarify",
+      "title": "Hỏi lại khi không nghe rõ",
+      "phrases": [
+        {"id": "p041", "en": "Sorry, could you repeat that, please?", "vi": "Xin lỗi, anh/chị nhắc lại được không?", "note": "Câu an toàn nhất, dùng được mọi lúc."},
+        {"id": "p042", "en": "Could you speak a little more slowly, please?", "vi": "Anh/chị nói chậm hơn một chút được không?", "note": ""},
+        {"id": "p043", "en": "Sorry, I didn't catch that.", "vi": "Xin lỗi, tôi chưa nghe kịp.", "note": "'Catch' ở đây nghĩa là nghe kịp, nghe rõ."},
+        {"id": "p044", "en": "What do you mean by \"lead time\"?", "vi": "\"Lead time\" ý anh/chị là gì?", "note": "Hỏi nghĩa của một từ cụ thể."},
+        {"id": "p045", "en": "Just to confirm, you said Friday, not Thursday?", "vi": "Cho tôi xác nhận lại, anh/chị nói thứ Sáu, không phải thứ Năm đúng không?", "note": "Kiểm tra lại thông tin quan trọng."},
+        {"id": "p046", "en": "Could you spell that for me, please?", "vi": "Anh/chị đánh vần giúp tôi được không?", "note": ""},
+        {"id": "p047", "en": "Sorry, the connection is bad. Could you say that again?", "vi": "Xin lỗi, đường truyền kém. Anh/chị nói lại được không?", "note": "Họp trực tuyến, gọi điện."},
+        {"id": "p048", "en": "So, if I understand correctly, ...", "vi": "Vậy, nếu tôi hiểu đúng thì...", "note": "Tóm tắt lại để chắc chắn mình hiểu đúng."}
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Trình bày số liệu",
+      "phrases": [
+        {"id": "p049", "en": "As you can see from this chart, ...", "vi": "Như quý vị thấy trên biểu đồ này, ...", "note": ""},
+        {"id": "p050", "en": "Sales increased by 12% compared with last year.", "vi": "Doanh số tăng 12% so với năm ngoái.", "note": "'By' + mức chênh lệch."},
+        {"id": "p051", "en": "Revenue rose from 3.2 to 4 million dollars.", "vi": "Doanh thu tăng từ 3,2 lên 4 triệu đô la.", "note": "Đọc 3.2 là 'three point two'."},
+        {"id": "p052", "en": "Costs fell slightly in the second quarter.", "vi": "Chi phí giảm nhẹ trong quý hai.", "note": ""},
+        {"id": "p053", "en": "The figures remained stable throughout the year.", "vi": "Số liệu giữ ổn định suốt cả năm.", "note": ""},
+        {"id": "p054", "en": "Sales peaked at 500 units in December.", "vi": "Doanh số đạt đỉnh 500 sản phẩm vào tháng Mười Hai.", "note": ""},
+        {"id": "p055", "en": "Approximately two thirds of our customers are repeat buyers.", "vi": "Khoảng hai phần ba khách hàng của chúng tôi là khách quay lại.", "note": ""},
+        {"id": "p056", "en": "Let me draw your attention to this figure.", "vi": "Xin quý vị chú ý đến con số này.", "note": ""}
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "t01",
+      "title": "Xin báo giá",
+      "subject": "Request for quotation – [product]",
+      "body": "Dear [Name],\n\nI am writing to request a quotation for [quantity] [product].\n\nCould you please also include information about delivery times and payment terms?\n\nThank you in advance for your help. I look forward to hearing from you.\n\nBest regards,\n[Your name]\n[Position], [Company]"
+    },
+    {
+      "id": "t02",
+      "title": "Xác nhận lịch họp",
+      "subject": "Meeting confirmation – [date]",
+      "body": "Dear [Name],\n\nThank you for your time on the phone today.\n\nI am writing to confirm our meeting on [day, date] at [time] at [place].\n\nPlease find attached the agenda. Let me know if you would like to add anything.\n\nKind regards,\n[Your name]"
+    },
+    {
+      "id": "t03",
+      "title": "Gửi tài liệu",
+      "subject": "[Document name] – for your review",
+      "body": "Dear [Name],\n\nPlease find attached the [document] for your review.\n\nI would be grateful if you could send me your feedback by [date].\n\nPlease let me know if you have any questions.\n\nBest regards,\n[Your name]"
+    },
+    {
+      "id": "t04",
+      "title": "Xin lỗi vì chậm trễ",
+      "subject": "Update on your order [number]",
+      "body": "Dear [Name],\n\nThank you for your patience.\n\nUnfortunately, your order has been delayed because of [reason]. We now expect delivery on [date].\n\nWe apologise for any inconvenience this may cause.\n\nKind regards,\n[Your name]"
+    }
+  ]
+}
