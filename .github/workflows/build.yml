@@ -37,16 +37,20 @@ jobs:
       - name: Build APK Android
         run: flutter build apk --release
 
-      - name: Build bản web
-        run: flutter build web --release
-
       - uses: actions/upload-artifact@v4
         with:
           name: EngGo-android-apk
           path: build/app/outputs/flutter-apk/app-release.apk
           retention-days: 30
 
-      - uses: actions/upload-artifact@v4
+      # Bản web là phụ: lỗi ở đây không làm hỏng file APK.
+      - name: Build bản web
+        id: web
+        continue-on-error: true
+        run: flutter build web --release --no-wasm-dry-run
+
+      - if: steps.web.outcome == 'success'
+        uses: actions/upload-artifact@v4
         with:
           name: EngGo-web
           path: build/web
