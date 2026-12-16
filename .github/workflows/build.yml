@@ -1,6 +1,8 @@
-﻿# Build EngGo trên máy chủ GitHub: kiểm tra code, chạy test, tạo file APK (Android) và bản web.
-# Bản web được đăng lên GitHub Pages: https://phuonglan123hn-ai.github.io/enggo/
-# File APK tải ở trang Actions → lần chạy → mục "Artifacts".
+﻿# Build EngGo trên máy chủ GitHub. Hai việc chạy song song, độc lập với nhau:
+#   web:     kiểm tra code, chạy test, build bản web và đăng lên GitHub Pages
+#            → https://phuonglan123hn-ai.github.io/enggo/
+#   android: build file APK (tải ở trang Actions → lần chạy → mục "Artifacts")
+# Lỗi ở bản Android (ví dụ máy chủ Maven tạm từ chối) không làm hỏng trang web, và ngược lại.
 name: Build EngGo
 
 on:
@@ -8,24 +10,12 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Chỉ một lần đăng web chạy cùng lúc; lần mới hủy lần cũ đang chờ.
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
-  build:
+  web:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    outputs:
-      web_ok: ${{ steps.web.outcome == 'success' }}
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
-
-      - uses: actions/setup-java@v5
-        with:
-          distribution: temurin
-          java-version: "17"
 
       - uses: subosito/flutter-action@v2
         with:
@@ -42,6 +32,59 @@ jobs:
       - name: Chạy test
         run: flutter test
 
+      # --base-href khớp đường dẫn GitHub Pages (tên kho).
+      - name: Build bản web
+        run: flutter build web --release --no-wasm-dry-run --base-href "/${{ github.event.repository.name }}/"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+
+  deploy-web:
+    needs: web
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.2
+          cache: true
+
+      # Cache thư viện Gradle để ít phải tải lại từ Maven (tránh lỗi 429 Too Many Requests).
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle*', 'android/gradle/wrapper/gradle-wrapper.properties', 'pubspec.lock') }}
+          restore-keys: gradle-${{ runner.os }}-
+
+      - name: Tải thư viện
+        run: flutter pub get
+
       - name: Build APK Android
         run: flutter build apk --release
 
@@ -50,29 +93,3 @@ jobs:
           name: EngGo-android-apk
           path: build/app/outputs/flutter-apk/app-release.apk
           retention-days: 30
-
-      # Bản web là phụ: lỗi ở đây không làm hỏng file APK.
-      # --base-href khớp đường dẫn GitHub Pages (tên kho).
-      - name: Build bản web
-        id: web
-        continue-on-error: true
-        run: flutter build web --release --no-wasm-dry-run --base-href "/${{ github.event.repository.name }}/"
-
-      - if: steps.web.outcome == 'success'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: build/web
-
-  deploy-web:
-    needs: build
-    if: needs.build.outputs.web_ok == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
