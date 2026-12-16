@@ -52,3 +52,4 @@ voice_samples/
 audio_missing_*.csv
 .claude/
 
+build_output/

@@ -1,11 +1,13 @@
 {
-    "name": "enggo",
-    "short_name": "enggo",
+    "name": "EngGo – Học tiếng Anh",
+    "short_name": "EngGo",
     "start_url": ".",
+    "scope": ".",
+    "lang": "vi",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#1E3A8A",
+    "theme_color": "#1E3A8A",
+    "description": "Học tiếng Anh giao tiếp cho người Việt đi làm: mỗi ngày 10 phút, có giọng đọc mẫu và luyện nói.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
