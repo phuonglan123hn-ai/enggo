@@ -227,12 +227,11 @@ class AppState extends ChangeNotifier {
     await _commit();
   }
 
-  /// Đổi giọng nam/nữ. Trả về false nếu máy chưa có giọng tiếng Anh đúng giới tính đó.
-  Future<bool> setVoiceGender(String g) async {
+  /// Đổi giọng nam/nữ.
+  Future<void> setVoiceGender(String g) async {
     progress.voiceGender = g;
-    final ok = await speech.setGender(g);
+    speech.setGender(g);
     await _commit();
-    return ok;
   }
 
   /// Trả về false nếu chưa được cấp quyền thông báo.
@@ -246,7 +245,7 @@ class AppState extends ChangeNotifier {
     await store.clear();
     await reminders.schedule(ReminderSlot.off);
     progress = Progress();
-    await speech.setGender(progress.voiceGender);
+    speech.setGender(progress.voiceGender);
     notifyListeners();
   }
 

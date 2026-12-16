@@ -150,31 +150,15 @@ class ProfileScreen extends StatelessWidget {
               items: const [('female', 'Giọng nữ'), ('male', 'Giọng nam')],
               value: p.voiceGender,
               onChanged: (g) async {
-                final ok = await app.setVoiceGender(g);
+                await app.setVoiceGender(g);
                 await app.say('Hello, nice to meet you.');
-                if (!ok && context.mounted) {
-                  showInfo(
-                    context,
-                    'Điện thoại chưa có ${g == 'male' ? 'giọng nam' : 'giọng nữ'} tiếng Anh. '
-                    'Bạn có thể tải thêm trong Cài đặt > Chuyển văn bản thành giọng nói (Android) '
-                    'hoặc Trợ năng > Nội dung được đọc > Giọng nói (iPhone).',
-                  );
-                }
               },
             ),
             const SizedBox(height: 6),
             Text(
-              app.speech.recordedCount(p.voiceGender) > 0
-                  ? app.speech.recordedSourceText(p.voiceGender) +
-                      (app.speech.voiceName != null ? ' Câu chưa có file dùng giọng máy ${app.speech.voiceName}.' : '')
-                  : app.speech.voiceName != null
-                      ? 'Đang dùng giọng máy: ${app.speech.voiceName}'
-                      : 'Đang dùng giọng máy của điện thoại.',
+              app.speech.recordedSourceText(p.voiceGender),
               style: context.tt.bodySmall!.copyWith(color: pal.ink2),
             ),
-            const SizedBox(height: 6),
-            Text('Mẹo: giọng chất lượng cao ("Nâng cao", "Premium", "Natural") nghe tự nhiên hơn — tải trong cài đặt giọng nói của máy, ứng dụng sẽ tự chọn.',
-                style: context.tt.bodySmall!.copyWith(color: pal.ink2)),
             const SizedBox(height: 16),
             Text('Tốc độ giọng đọc mặc định', style: context.tt.titleMedium),
             const SizedBox(height: 8),
@@ -183,7 +167,7 @@ class ProfileScreen extends StatelessWidget {
               value: p.voiceRate,
               onChanged: (r) {
                 app.setVoiceRate(r);
-                app.say('Nice to meet you.');
+                app.say('Hello, nice to meet you.'); // câu này có file đọc sẵn
               },
             ),
             const SizedBox(height: 8),

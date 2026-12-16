@@ -1,21 +1,11 @@
-﻿# Build EngGo trên máy chủ GitHub. Hai việc chạy song song, độc lập với nhau:
-#   web:     kiểm tra code, chạy test, build bản web và đăng lên GitHub Pages
-#            → https://phuonglan123hn-ai.github.io/enggo/
-#   android: chỉ chạy khi bấm "Run workflow" và chọn build_apk; build file APK
-#            (tải ở trang Actions → lần chạy → mục "Artifacts")
-# Mỗi lần push chỉ build và đăng trang web.
+﻿# Mỗi lần push lên main: kiểm tra code, chạy test, build bản web và đăng lên GitHub Pages
+#   → https://phuonglan123hn-ai.github.io/enggo/
 name: Build EngGo
 
 on:
   push:
     branches: [main]
-  # Nút "Run workflow" trên trang Actions; chọn build_apk để tạo thêm file APK Android.
   workflow_dispatch:
-    inputs:
-      build_apk:
-        description: "Build thêm file APK Android"
-        type: boolean
-        default: false
 
 jobs:
   web:
@@ -63,41 +53,3 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  android:
-    if: github.event_name == 'workflow_dispatch' && inputs.build_apk
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v5
-
-      - uses: actions/setup-java@v5
-        with:
-          distribution: temurin
-          java-version: "17"
-
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: stable
-          flutter-version: 3.50.2
-          cache: true
-
-      # Cache thư viện Gradle để ít phải tải lại từ Maven (tránh lỗi 429 Too Many Requests).
-      - uses: actions/cache@v4
-        with:
-          path: |
-            ~/.gradle/caches
-            ~/.gradle/wrapper
-          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle*', 'android/gradle/wrapper/gradle-wrapper.properties', 'pubspec.lock') }}
-          restore-keys: gradle-${{ runner.os }}-
-
-      - name: Tải thư viện
-        run: flutter pub get
-
-      - name: Build APK Android
-        run: flutter build apk --release
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: EngGo-android-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
-          retention-days: 30
