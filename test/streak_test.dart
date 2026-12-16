@@ -74,6 +74,9 @@ void main() {
   test('audioKey khớp với tools/export_audio_script.ps1', () {
     expect(audioKey('introduce'), '79185236');
     expect(audioKey('  Let me introduce my colleague,   Mr. Lam. '), '6b8e7efb');
+    // Giá trị băm lớn: trên web (số thực JS) phép nhân trực tiếp từng cho kết quả sai.
+    expect(audioKey('Hello, nice to meet you.'), 'c8877079');
+    expect(audioKey("What's the Wi-Fi password?"), 'c8f728fa');
   });
 
   test('compareSpeech so khớp từng từ, bỏ qua dấu câu và hoa thường', () {

@@ -29,6 +29,11 @@ jobs:
       - name: Chạy test
         run: flutter test
 
+      # Chạy lại test trong Chrome: số trên web là số thực JS, có lỗi chỉ xuất hiện ở đây
+      # (ví dụ mã file giọng đọc từng bị tính sai trên web).
+      - name: Chạy test trên web (Chrome)
+        run: flutter test --platform chrome
+
       # --base-href khớp đường dẫn GitHub Pages (tên kho).
       - name: Build bản web
         run: flutter build web --release --no-wasm-dry-run --base-href "/${{ github.event.repository.name }}/"

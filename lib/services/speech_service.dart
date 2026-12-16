@@ -154,10 +154,13 @@ class SpeechService {
 /// Phải khớp với tools/export_audio_script.ps1 và bản mẫu web.
 String audioKey(String text) {
   final norm = text.trim().replaceAll(RegExp(r'\s+'), ' ');
+  // Trên web, số của Dart là số thực JavaScript, chỉ chính xác tới 2^53: phép nhân
+  // h * 0x01000193 trực tiếp bị sai số → tên file sai → không phát được giọng đọc.
+  // Tách số nguyên tố 0x01000193 = 2^24 + 0x193 để mọi phép tính đều < 2^53 (đúng cả web lẫn máy).
   var h = 0x811c9dc5;
   for (final b in utf8.encode(norm)) {
-    h ^= b;
-    h = (h * 0x01000193) & 0xFFFFFFFF;
+    h = (h ^ b) % 0x100000000;
+    h = ((h % 0x100) * 0x1000000 + h * 0x193) % 0x100000000;
   }
   return h.toRadixString(16).padLeft(8, '0');
 }
