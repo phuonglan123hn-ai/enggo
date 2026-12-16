@@ -32,18 +32,25 @@ class SpeechService {
   /// Giọng đang dùng có đúng giới tính đã chọn không.
   bool voiceMatchesGender = true;
 
+  /// Giới hạn chờ cho các lệnh của giọng máy. Trên web, trình duyệt có thể không bao giờ
+  /// trả danh sách giọng; nếu chờ mãi thì nút "Nghe" sẽ không làm gì cả.
+  static const _ttsTimeout = Duration(seconds: 3);
+
   Future<void> _ensureTts() async {
     if (_ttsReady) return;
+    _ttsReady = true;
     try {
-      final gb = await _tts.isLanguageAvailable('en-GB');
-      await _tts.setLanguage(gb == true ? 'en-GB' : 'en-US');
-      await _tts.setVolume(1.0);
-      await _tts.awaitSpeakCompletion(true);
+      final gb = await _tts.isLanguageAvailable('en-GB').timeout(_ttsTimeout);
+      await _tts.setLanguage(gb == true ? 'en-GB' : 'en-US').timeout(_ttsTimeout);
+      await _tts.setVolume(1.0).timeout(_ttsTimeout);
+      await _tts.awaitSpeakCompletion(true).timeout(_ttsTimeout);
     } catch (_) {
       // Một số thiết bị không trả lời truy vấn ngôn ngữ; vẫn thử đọc với mặc định.
     }
-    _ttsReady = true;
-    await _applyVoice();
+    await _applyVoice().timeout(_ttsTimeout, onTimeout: () {
+      voiceName = null;
+      voiceMatchesGender = false;
+    });
   }
 
   /// Đổi giọng nam/nữ. Trả về false nếu không có bản ghi người thật lẫn giọng máy đúng giới tính đó.
@@ -147,13 +154,12 @@ class SpeechService {
 
   /// Đọc lần lượt nhiều câu (ví dụ cả đoạn hội thoại).
   Future<void> speakAll(List<String> lines, {double rate = 0.85}) async {
-    await _ensureTts();
     final token = ++_queueToken;
-    await _tts.stop();
     await _player.stop();
-    await _tts.setSpeechRate((_normalRate * rate).clamp(0.1, 1.0).toDouble());
+    if (_ttsReady) await _tts.stop().timeout(_ttsTimeout, onTimeout: () => null);
     for (final l in lines) {
       if (token != _queueToken) return; // Người học đã bấm nghe câu khác.
+      // Ưu tiên bản ghi: phát ngay, không cần khởi động giọng máy.
       final rec = _recordingFor(l);
       if (rec != null) {
         try {
@@ -163,6 +169,9 @@ class SpeechService {
           // File hỏng: đọc bằng giọng máy.
         }
       }
+      if (token != _queueToken) return;
+      await _ensureTts();
+      await _tts.setSpeechRate((_normalRate * rate).clamp(0.1, 1.0).toDouble()).timeout(_ttsTimeout, onTimeout: () => null);
       await _tts.speak(l);
     }
   }
@@ -170,7 +179,7 @@ class SpeechService {
   Future<void> stop() async {
     _queueToken++;
     await _player.stop();
-    await _tts.stop();
+    if (_ttsReady) await _tts.stop().timeout(_ttsTimeout, onTimeout: () => null);
   }
 
   /// Có thể nhận giọng nói trên thiết bị này không (đồng thời xin quyền micro).
